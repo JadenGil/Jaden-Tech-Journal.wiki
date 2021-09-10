@@ -1,0 +1,3 @@
+IN the packet tracer lab I learned how to deploy workstations and switches by dragging and placing them onto plane. 
+I also learned how to connect cords by dragging them onto the PC and connecting it to the switch
+I also learned how to ping another computer on the workplane by selecting the computer you want to ping with, selecting the desktop tab, selecting command prompt, and pinging the other work station
