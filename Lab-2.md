@@ -15,4 +15,4 @@ When creating a new user for yourself make sure to uncheck "user must change pas
 
 When pining a different computer you'll have to run an NSLookup command in order to ping it
 
-To add a new user to a domain go to the control panel, select "Systems and security", select "System", select "system properties" on the sidebar, select "change", add the domain, put in the credentials of a user with permissions, and the user should be added.
+To add a new user to a domain go to the control panel, select "Systems and security", select "System", select "system properties" on the sidebar, select "change", add the domain, put in the credentials of a user with permissions, and the user should be added once the machine is restarted.
