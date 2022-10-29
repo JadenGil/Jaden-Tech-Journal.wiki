@@ -31,6 +31,14 @@ removed welcome.conf
 1. cd /etc/httpd/conf.d
 2. rm welcome.conf
 
-addend index.html to /var/www/html using vi
+added index.html to /var/www/html using vi and tested it on chrome
+
+I then installed PHP on web01-jaden with wk02-jaden via SSH and created index.php in /var/www/html
+
+Used SSH to log into jaden.gilmond-adm@jaden.local@web01-jaden
+
+
+
+
 
  
