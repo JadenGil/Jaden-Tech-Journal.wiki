@@ -2,7 +2,7 @@
 ## Course Journal
 * [[NET-150]]
 * [[SYS-255]]
-* [[SEC-260]]
+* [[SYS-265]]
 
 ***
 
