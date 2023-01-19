@@ -15,6 +15,12 @@ DNS: 10.0.5.2
 
 - Go into control panel > System and security > system > computer name > change settings > and change the name to wks01-jaden. The system will restart to confirm the name change
 
+AD01:
+
+- Changed from WAN to LAN settings
+- Boot-up, changed the name and made sure the network was set up properly
+
+
 - Open the web browser and go to 10.0.5.2 to log into pfsense and begin setup
 
 Hostname: fw01-jaden
