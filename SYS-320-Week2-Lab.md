@@ -1,7 +1,7 @@
 Code for Peer and Server bash files
 
 Peer.bash
-
+"""
 #!/bin/bash
 
 # Storyline: Create peer VPN configuration file
@@ -98,7 +98,7 @@ sudo cp wg0.conf /etc/wireguard
 sudo wg addconf wg0 <(wg-quick strip wg0)
 
 "
-
+"""
 Server.bash
 
 #!/bin/bash
