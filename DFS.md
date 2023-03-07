@@ -6,6 +6,8 @@ In addition, the DFS architecture includes mechanisms for load balancing and fai
 
 Overall, the fault-tolerant design of the DFS system allows it to continue to provide reliable access to files even if one or more servers in the system go down.
 
+----------
+
 When you add a primary DFS system, it typically becomes the primary point of contact for clients accessing the file system. As a result, any changes made to files on the primary system are replicated to the secondary systems in the DFS.
 
 If you made changes to a file on a secondary DFS system before adding the new primary system, those changes may not have been replicated to the new primary system. When you added the new primary system, the replication mechanism may have overwritten the version of the file on the primary system with the version from one of the secondary systems. This would result in any changes you made to the file on the secondary system being lost.
