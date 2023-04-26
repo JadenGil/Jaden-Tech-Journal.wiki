@@ -35,7 +35,7 @@
 `# Append the IP addresses to the temp IP list.`
 `Select-String -Path $input_paths -Pattern $regex_drop | ``
 `ForEach-Object { $_.Matches } | ``
-`ForEach-Object { $._Value } | Sort-Object | Get-Unique | ``
+`ForEach-Object { $_.Value } | Sort-Object | Get-Unique | ``
 `Out-File -FilePath "ips-bad.tmp"`
 
 `# Get IP addresses discovered, loop through and replace the beginning of the line with the IPTables syntax`
