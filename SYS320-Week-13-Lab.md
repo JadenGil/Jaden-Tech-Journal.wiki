@@ -6,8 +6,9 @@
 
     `# Extract the filename`
     `$temp = $u.split("/")`
-    `$temp[4]`
+    
     `# THe last element in the array taken off the filename`
+    `$file_name = $temp[4]`
 
     `if (Test-Path $file_name) {`
 
@@ -24,12 +25,12 @@
 `}# close the foreach loop`
 
 `# Array containing the filename`
-`$input_paths = @('.\compromised-ips.txt','|.\emerging-botcc.rules') `
+`$input_paths = @('.\compromised-ips.txt','.\emerging-botcc.rules') `
 
 `#Extract the IP addresses`
 `# 108.190.109.107`
 `#108.191.2.72`
-`$regex_drop = '\b\d{1,3}\.\d{1,3}\.\d{1,3}\b'`
+`$regex_drop = '\b\d{1,3}\.\d{1,3}\.\d{1,3}\.\d{1,3}\b'`
 
 `# Append the IP addresses to the temp IP list.`
 `Select-String -Path $input_paths -Pattern $regex_drop | ``
@@ -40,6 +41,6 @@
 `# Get IP addresses discovered, loop through and replace the beginning of the line with the IPTables syntax`
 `# After the IP address, add the remaining IPTables syntax and save the results file`
 `# iptables -A INPUT -s 108.191.2.72 -j DROP`
-`(Get-Content -Path ".\ips-bad.tmp") | %`
+`(Get-Content -Path ".\ips-bad.tmp") | % ``
 `{ $_ -replace "^","iptables -A INPUT -s " -replace "$", " -j DROP" } | ``
 `Out-File -FilePath "iptables.bash"`
