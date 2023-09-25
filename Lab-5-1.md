@@ -29,3 +29,10 @@ This is the design of my workspace before connecting anything or assigning IPs
 
 ***
 
+To start the connection process I added all of the VLANs listed on the table above to all of the routers.
+
+After that I added trunk ports to Noth, South, and Data Center Cores
+
+fa0-6 are assigned to Clinic on each wing
+fa7-10 are assigned to Visitor on each wing
+fa11-17 are assigned to Office on each wing
