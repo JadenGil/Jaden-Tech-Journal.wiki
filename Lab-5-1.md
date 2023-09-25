@@ -36,3 +36,15 @@ After that I added trunk ports to Noth, South, and Data Center Cores
 fa0-6 are assigned to Clinic on each wing
 fa7-10 are assigned to Visitor on each wing
 fa11-17 are assigned to Office on each wing
+
+***
+
+DHCP Server setup:
+
+![image](https://github.com/JadenGil/Jaden-Tech-Journal/assets/90208715/3ea3a879-a330-4f8c-bcbb-617ca347d57d)
+
+PC properly getting IP address via DHCP
+
+![image](https://github.com/JadenGil/Jaden-Tech-Journal/assets/90208715/a213ac5a-5fbe-4d3a-9cdd-54ccc7474ba0)
+
+
