@@ -48,3 +48,32 @@ PC properly getting IP address via DHCP
 ![image](https://github.com/JadenGil/Jaden-Tech-Journal/assets/90208715/a213ac5a-5fbe-4d3a-9cdd-54ccc7474ba0)
 
 
+I then added another PC to the south router and made sure that it too was able to connect through DHCP
+
+![image](https://github.com/JadenGil/Jaden-Tech-Journal/assets/90208715/c6958f2f-0f2e-4ff9-91cf-4eefd89cdeff)
+
+And then I ran a ping between the north and south PCs
+
+![image](https://github.com/JadenGil/Jaden-Tech-Journal/assets/90208715/49e5fa68-d310-4557-8762-465916ba36ba)
+
+I then set up my DNS server with the IP address of  10.4.6.3 and made sure It worked on both PCs:
+
+![image](https://github.com/JadenGil/Jaden-Tech-Journal/assets/90208715/f7eda943-0c21-4b51-91dc-f525a11df0ea)
+![image](https://github.com/JadenGil/Jaden-Tech-Journal/assets/90208715/181b4667-a1f2-4d3f-91ad-f58754f27f43)
+![image](https://github.com/JadenGil/Jaden-Tech-Journal/assets/90208715/5f589270-f8b7-4420-9858-19ddcc1527ea)
+
+***
+
+This is the updated DHCP settings the DNS IP should be the same between every single server
+
+![image](https://github.com/JadenGil/Jaden-Tech-Journal/assets/90208715/8cfd2719-5dac-41bb-aaa3-6ff7cc005b09)
+
+This is the DNS settings:
+
+![image](https://github.com/JadenGil/Jaden-Tech-Journal/assets/90208715/ae9b2ff9-6ef1-4a4f-92a4-88eb78edd0ef)
+
+
+
+
+
+
