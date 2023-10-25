@@ -24,3 +24,5 @@ West | 10.4.40.0 | 255.255.255.0 | 10.4.40.1 | West-Router
 ![image](https://github.com/JadenGil/Jaden-Tech-Journal/assets/90208715/87ee808c-434d-4255-8898-7188c0649aa9)
 
 
+
+
