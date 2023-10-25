@@ -1,4 +1,4 @@
-To start this assignment I began by assigning giving each router a IP and Netmask:
+To start this assignment I began by assigning each router an IP and Netmask:
 
 <html>
 <body>
@@ -12,3 +12,4 @@ West | 10.4.40.0 | 255.255.255.0 | 10.4.40.1 | West-Router
 <!--EndFragment-->
 </body>
 </html>
+
