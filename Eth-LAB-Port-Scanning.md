@@ -39,5 +39,35 @@ Seventh Deliverable:
 ![image](https://github.com/JadenGil/Jaden-Tech-Journal/assets/90208715/6df6c2a4-c269-46c4-8c48-f41adeb73192)
 
 
+The Script:
+
+`#!/bin/bash`
+
+`#This code was made by Jaden Gilmond`
+
+`hostfile=`
+`portfile=`
+
+`if [ ! -e "$hostfile" ]; then`
+	`echo "ERROR! The host file '$hostfile' was not found."`
+	`exit 1`
+`fi`
+
+`if [ ! -e "$portfile" ]; then`
+	`echo "ERROR! the port file '$portfile' was not found"`
+	`exit 1`
+`fi`
+`#^ these check if the host and port files exist and if they don't then it will respond with and error and stop the script^`
+
+
+`echo "host,port"`
+
+`for host in $(cat $hostfile); do`
+  `for port in $(cat $portfile); do`
+	`timeout .1 bash -c "echo >dev/tcp/$host/$port" 2>/dev/null &&`
+  	`echo "$host,$port"`
+  `done`
+`done`
+
 
 
