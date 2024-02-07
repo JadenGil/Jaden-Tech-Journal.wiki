@@ -25,3 +25,16 @@ Followed by
 
 ***
 
+Deliverable 1:
+
+
+***
+
+Deliverable 2:
+
+![image](https://github.com/JadenGil/Jaden-Tech-Journal/assets/90208715/f50796ab-e72d-49bb-819e-8292b4312359)
+
+***
+
+
+
