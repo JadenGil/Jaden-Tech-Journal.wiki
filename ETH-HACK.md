@@ -2,6 +2,8 @@
 * [[Eth-LAB Port Scanning]]
 * [[Eth-LAB Port Scanning 2]]
 * [[Win lab 1]]
+* [[3.2 DNS uses TCP]]
+
 
 
 
