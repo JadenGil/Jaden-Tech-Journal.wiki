@@ -7,6 +7,10 @@
 * [[4.1 Cupcake]]
 * [[5.1 Password Guessing]]
 * [[6.1 + 6.2 Password Cracking]]
+* [[7.1]]
+* [[7.2]]
+
+
 
 
 
