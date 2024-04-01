@@ -33,6 +33,17 @@ Here you can click on admin_list and find username and password:
 
 ![image](https://github.com/JadenGil/Jaden-Tech-Journal/assets/90208715/7a2bea3c-de4c-432c-952d-2ec18381f071)
 
+After using hashcat on the hashed file from the entrance exam file you should get a cracked password
+
+![image](https://github.com/JadenGil/Jaden-Tech-Journal/assets/90208715/a6c70388-31fd-424d-af5d-bfc74d637faf)
+
+User-flag:
+
+![image](https://github.com/JadenGil/Jaden-Tech-Journal/assets/90208715/546c934c-595e-4939-8771-28eaaeb0b691)
+
+Root-flag:
+
+![image](https://github.com/JadenGil/Jaden-Tech-Journal/assets/90208715/182b1447-8e59-4a72-b3cd-2e39bda75a88)
 
 
 ***
