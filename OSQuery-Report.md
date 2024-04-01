@@ -127,3 +127,14 @@ This configuration instructs Wazuh to execute the specified query (SELECT * FROM
 `sudo systemctl restart wazuh-manager`
 
 Once the Wazuh manager is restarted, it will start collecting data from OSQuery according to the configured schedule. You can verify the integration by checking the Wazuh manager logs and reviewing the collected data in the Wazuh app or Kibana interface.
+
+***
+
+These are the links to all of the Parts of the tech demo
+
+https://youtu.be/pMHOG_RbEB4
+
+https://youtu.be/nH5Pxpk1JBE
+
+https://youtu.be/OYfM4pdd_tI
+
