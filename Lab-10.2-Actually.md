@@ -32,6 +32,25 @@ Now that I know these exploits I can utilize the searchsploit command in kali:
 
 ![image](https://github.com/JadenGil/Jaden-Tech-Journal/assets/90208715/34338f24-f157-43fc-a4ef-53dd91d780a1)
 
+Once I found this I went to this page and was presented with this:
+
+![image](https://github.com/JadenGil/Jaden-Tech-Journal/assets/90208715/31172a70-9e07-4b66-bd80-adbb484ae273)
+
+Because of the other page I was able to find that the username is obviously gandalf but the password is a bit tricky to find if you don't know where to look but it is also hidden just below the surface on the main page. Just inspect the page and there should be a keyword that pops out
+
+![image](https://github.com/JadenGil/Jaden-Tech-Journal/assets/90208715/4a8a4a51-2ecb-404d-9a99-e7b882de2411)
+
+Use those as the username and password and you're in. Super easy!
+
+![image](https://github.com/JadenGil/Jaden-Tech-Journal/assets/90208715/569fe307-6794-415f-ab1b-1b195931896f)
+
 ***
+### Gaining a Foothold
 
+Once you're logged in it's fairly easy to gain a foothold 
 
+You'll first want to enter MySQL:
+
+![image](https://github.com/JadenGil/Jaden-Tech-Journal/assets/90208715/eebd35e8-1199-4724-a752-8fbb99189abc)
+
+Scroll down to "user"
