@@ -58,3 +58,18 @@ Scroll down to "user"
 ![image](https://github.com/JadenGil/Jaden-Tech-Journal/assets/90208715/3e2d2dcb-531f-4fd4-8c84-058ce48e3a03)
 
 and edit "root"
+
+![image](https://github.com/JadenGil/Jaden-Tech-Journal/assets/90208715/c5ef89b3-78cb-4bba-bfcc-cfeb2ddd3917)
+
+When in editing mode you just need to scroll a bit and you'll find a hashed password in a section called "authentication_string"
+
+![image](https://github.com/JadenGil/Jaden-Tech-Journal/assets/90208715/624c66fd-6c8e-44a2-a03f-cfc7f39c191e)
+
+To unhash this I used the command `john --wordlist=/usr/share/wordlist/rockyou.txt gandalfhash.txt` and got this output:
+
+![image](https://github.com/JadenGil/Jaden-Tech-Journal/assets/90208715/d48c0889-b1f6-4210-b967-78d781324ef2)
+
+after doing this you'll want to make a backdoor on the network. I achieved this by using weevely
+
+![image](https://github.com/JadenGil/Jaden-Tech-Journal/assets/90208715/381b153d-bfcc-483e-9528-8aa25dcaa116)
+
