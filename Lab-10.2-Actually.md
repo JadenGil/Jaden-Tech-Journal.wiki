@@ -20,13 +20,9 @@ To do this it is done the same way as the other labs using NMAP. I used the comm
 ***
 ### Finding Nancinir Vulnerabilities:
 
-Just like the other labs dirb is our best friend here and we can use the command `dirb HTTP://10.0.5.28/` by doing this you can see that there is phpmyadmin on the server and that that will most likely be our ticket to exploitation. After doing research on the exploit-db I was able to find a few Exploits on phpmyadmin ver. 4.8.1 here are the links to those exploits:
+Just like the other labs dirb is our best friend here and we can use the command `dirb HTTP://10.0.5.28/` by doing this you can see that there is phpmyadmin on the server and that that will most likely be our ticket to exploitation. After doing research on the exploit-db I was able to find a few Exploits on phpmyadmin ver. 4.8.1 but discovered that they're all the same with slightly different documentation so I will list the one I used here:
 
 https://www.exploit-db.com/exploits/50457
-
-https://www.exploit-db.com/exploits/44928
-
-https://www.exploit-db.com/exploits/44924
 
 Now that I know these exploits I can utilize the searchsploit command in kali:
 
@@ -74,3 +70,39 @@ after doing this you'll want to make a backdoor on the network. I achieved this 
 ![image](https://github.com/JadenGil/Jaden-Tech-Journal/assets/90208715/381b153d-bfcc-483e-9528-8aa25dcaa116)
 
 Started a server using python:
+
+![image](https://github.com/JadenGil/Jaden-Tech-Journal/assets/90208715/1114b61c-ac00-49d7-8a61-27f3e0ea9d1c)
+
+![image](https://github.com/JadenGil/Jaden-Tech-Journal/assets/90208715/75826bbe-ff04-4f62-98ce-0f0c6d00e51f)
+
+Got in using weevely:
+
+![image](https://github.com/JadenGil/Jaden-Tech-Journal/assets/90208715/9c1a24cd-cd89-4c35-9d03-8281a0058ede)
+
+***
+### Admin Access Time:
+
+Enter this super long command on the CMD where you're logged into weevley already:
+
+![image](https://github.com/JadenGil/Jaden-Tech-Journal/assets/90208715/d172a970-410b-4087-96c8-3048978bf27e)
+
+But not before running nc -nlvp 4449 on a different CMD
+
+When you run that command you'll get presented with this on the other CMD
+
+![image](https://github.com/JadenGil/Jaden-Tech-Journal/assets/90208715/cff61af3-4947-41d7-9e07-e299c59a6290)
+
+From here you'll want to su into gandalf
+
+![image](https://github.com/JadenGil/Jaden-Tech-Journal/assets/90208715/3cd9a5bc-f72d-47c8-9c9c-e532dbd1fa89)
+
+when you log in run `cd` to get out of phpmyadmin and then `ls` and you'll find the flag
+
+![image](https://github.com/JadenGil/Jaden-Tech-Journal/assets/90208715/5d37cbe2-6129-4876-9853-950f5b6cf72e)
+
+![image](https://github.com/JadenGil/Jaden-Tech-Journal/assets/90208715/2a2513c6-1e70-4624-9e05-f0d6867cae29)
+
+Root flag:
+
+![image](https://github.com/JadenGil/Jaden-Tech-Journal/assets/90208715/379078e9-ac93-4386-a585-6ee1e784d865)
+
