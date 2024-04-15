@@ -28,4 +28,10 @@ https://www.exploit-db.com/exploits/44928
 
 https://www.exploit-db.com/exploits/44924
 
+Now that I know these exploits I can utilize the searchsploit command in kali:
+
+![image](https://github.com/JadenGil/Jaden-Tech-Journal/assets/90208715/34338f24-f157-43fc-a4ef-53dd91d780a1)
+
+***
+
 
