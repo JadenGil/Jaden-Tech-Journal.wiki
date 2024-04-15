@@ -54,3 +54,7 @@ You'll first want to enter MySQL:
 ![image](https://github.com/JadenGil/Jaden-Tech-Journal/assets/90208715/eebd35e8-1199-4724-a752-8fbb99189abc)
 
 Scroll down to "user"
+
+![image](https://github.com/JadenGil/Jaden-Tech-Journal/assets/90208715/3e2d2dcb-531f-4fd4-8c84-058ce48e3a03)
+
+and edit "root"
