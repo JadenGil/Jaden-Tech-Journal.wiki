@@ -1,4 +1,4 @@
-### HIPPA
+## HIPPA
 
 HIPAA (Health Insurance Portability and Accountability Act) is a law that protects your private health information. It stops healthcare providers, insurance companies, and other organizations from sharing your medical details without your permission. Here are the key points:
 
