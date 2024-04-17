@@ -151,4 +151,3 @@ Benefits/Value: SOX has improved transparency and accountability in corporate fi
 Drawbacks/Challenges/Weaknesses: One potential drawback of SOX is the compliance burden it imposes on companies, especially smaller firms with limited resources. Critics argue that the costs of compliance may outweigh the benefits, particularly for smaller companies that may not pose significant systemic risks. Additionally, some argue that SOX may discourage companies from going public due to the increased regulatory burden and compliance costs.
 
 ***
-## 
