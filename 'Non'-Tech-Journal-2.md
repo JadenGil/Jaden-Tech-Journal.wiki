@@ -22,6 +22,13 @@ Halo/Horns effect:
 
 - Horns is the opposite effect 
 
+Similarity Bias:
+
+- Surrounding yourself with like-minded people by default because we as people generally prefer to work with folks we agree with
+
+Contrast Effect:
+
+- Comparing the 
 
 ## Risk Management Framework
 
