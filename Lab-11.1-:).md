@@ -43,3 +43,22 @@ It'll likely tell you that the session is already interactive but you should alw
 You can then run guid
 
 ![image](https://github.com/JadenGil/Jaden-Tech-Journal/assets/90208715/6e052ce1-44b6-4c5b-bc75-dc961115dc42)
+
+Once you do that run `shell` and then `python3 -c 'import pty; pty.spawn("/bin/bash")'` You'll also want to **make sure** you `su gandalf` and long in so you can get the needed information
+
+User-Flag:
+
+![image](https://github.com/JadenGil/Jaden-Tech-Journal/assets/90208715/6a221013-822f-4804-8680-95f58dc4a7f8)
+
+You need to `su root` to make more progress but just that command wont work because we don't know the root password but if we use the command `sudo su root` it'll bypass the need for the root password and it'll just accept gandalfs password
+
+![image](https://github.com/JadenGil/Jaden-Tech-Journal/assets/90208715/1651b913-0142-44f0-9816-083895e3296f)
+
+Root-Flag:
+
+![image](https://github.com/JadenGil/Jaden-Tech-Journal/assets/90208715/255a2819-46e7-4440-903e-46f5c1d77627)
+
+***
+## Reflection:
+
+Between the 2 methods we used metasploit is much easier to use as it has a more streamlined process the process of learning metasploit was also overall more enjoyable because I found it easier to wrap my head around
