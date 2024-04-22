@@ -28,7 +28,15 @@ Similarity Bias:
 
 Contrast Effect:
 
-- Comparing the 
+- Comparing the skills and attributes of other individuals to the skills and attributes required for that job
+
+Attribution Bias:
+
+- When we really want to do something we will blame failure on external factors like the people we're working with 
+
+Confirmation Bias:
+
+- When passing judgment on another person we will subconsciously look for evidence to back up our personal opinions of that person. This is because we so badly want to believe we're right that we convince ourselves that we made the proper assesment
 
 ## Risk Management Framework
 
