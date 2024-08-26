@@ -29,12 +29,51 @@ Sending a letter vs. a packet
 
 It's the groundwork of the entire internet (Become very familiar with the OSI Model)
 
-![image](https://github.com/user-attachments/assets/31161556-b087-4c2d-b774-3ed771a542ca)
+![image](https://github.com/user-attachments/assets/975ac6d1-2cf7-438e-a26c-f3946e0a9d14)
+
+Layer 7 is the Application Layer:
+
+The data that the computer is sending/receiving “I would like to view the webpage www.google.com”
+
+Layer 6 is the Presentation Layer:
+
+Compression, Encryption, other encoding
+
+Layer 5 is the Session Layer:
+
+Session setup and teardown
+
+Layer 4 is the Transport Layer:
+
+Port numbers that tell the receiver what app the data is for 
+
+- Port 80 -- HTTP web traffic
+- Port 25 -- SMTP email
+- Port 22 -- SSH
+
+Layer 3 is the Network Layer: 
+
+IP addresses of the sender and receiver
+
+Layer 2 is the Datalink Layer:
+
+Defines how the pkts get onto the media
+
+- Decides when it's safe to send -- prevents collisions
+- Also determines if the receiver is ready
+
+Layer 1 is the Physical Layer:
+
+Physically sends the bits over media (Copper wires, fiber optic, radio waves, etc)
+
+Another graphic for the OSI layer:
+
+![image](https://github.com/user-attachments/assets/43ef083b-c5e1-4d31-b7c8-4e13cc550dbc)
 
 
 ***
 
-Net Addressiung
+Net Addressing
 
 Net ID:
 
@@ -42,6 +81,8 @@ Net ID:
 
 Host ID:
 
--
+- Second part of IP Address
 
 MAC Address:
+
+- Unique to every network adapter
