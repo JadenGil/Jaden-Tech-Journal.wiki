@@ -30,3 +30,18 @@ Sending a letter vs. a packet
 It's the groundwork of the entire internet (Become very familiar with the OSI Model)
 
 ![image](https://github.com/user-attachments/assets/31161556-b087-4c2d-b774-3ed771a542ca)
+
+
+***
+
+Net Addressiung
+
+Net ID:
+
+- First part of IP Address
+
+Host ID:
+
+-
+
+MAC Address:
