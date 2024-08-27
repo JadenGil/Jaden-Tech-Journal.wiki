@@ -8,9 +8,11 @@ Once in configuration mode use the command `show int` to make sure all of the ne
 
 ![image](https://github.com/user-attachments/assets/6180b0af-b6a4-4b5f-966a-ebc39b1eae02)
 
-There wont be any IP addresses on the interfaces yet, to set those you'll want to use the command `set interfaces ethernet eth(# Here) address x.x.x.x/subnet_goes_here`
+There won't be any IP addresses on the interfaces yet, to set those you'll want to use the command `set interfaces ethernet eth(# Here) address x.x.x.x/subnet_goes_here`
 
 Once that is done on all three interfaces on both machines it should look something like this when using `show int`:
 
 ![image](https://github.com/user-attachments/assets/31c44eaa-0a85-49e1-9172-88aee47771b5)
+
+**Don't forget to type `commit` and `save` after doing this or none of that will save**
 
