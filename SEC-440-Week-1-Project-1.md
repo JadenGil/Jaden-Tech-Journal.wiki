@@ -1,0 +1,16 @@
+# Configuring VyOS:
+
+Before entering the machines make sure to set the interfaces by right-clicking on the VM and selecting "edit settings". From here you can select "ADD NEW DEVICE" and under the 'Network' tab of this menu select "Network Adapter". There should now be three network adapters and they should be set as WAN, LAN, and OPT respectively. Do this on both VyOS VMs and you should be good to enter the VMs.
+
+Enter configuration mode by typing `config` in the terminal.
+
+Once in configuration mode use the command `show int` to make sure all of the network adapters are available. It should look something like this at first:
+
+![image](https://github.com/user-attachments/assets/6180b0af-b6a4-4b5f-966a-ebc39b1eae02)
+
+There wont be any IP addresses on the interfaces yet, to set those you'll want to use the command `set interfaces ethernet eth(# Here) address x.x.x.x/subnet_goes_here`
+
+Once that is done on all three interfaces on both machines it should look something like this when using `show int`:
+
+![image](https://github.com/user-attachments/assets/31c44eaa-0a85-49e1-9172-88aee47771b5)
+
