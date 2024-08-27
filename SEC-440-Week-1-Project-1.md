@@ -21,6 +21,14 @@ Once that is done on all three interfaces on both machines it should look someth
 
 To configure the static route you'll want to be in configuration mode and type the following into the command line: `set protocols static route 0.0.0.0/0 next-hop <address>`
 
-It is also important to set the DNS server which can be done in configuration mode by typing `set system name-server <address>` into the command line
+It is also important to set the DNS server which can be done in configuration mode by typing `set system name-server <address>` into the command line followed by `set service DNS forwarding allow-from 10.0.5.0` and `set service dns forwarding listen-address 10.0.5.2` and `set dns forwarding system`
+
+Now you should make sure to configure the NAT source rule using the following commands:
+
+`set nat source rule 10 outbound-interface eth0`
+
+`set nat source rule 10 source address 10.0.5.2/24`
+
+`set nat source rule 10 translation address masquerade` 
 
 ***REMEMBER `commit` and `save`***
