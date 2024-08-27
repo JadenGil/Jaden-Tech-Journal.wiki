@@ -1,5 +1,7 @@
 CIA Triad:
 
+https://www.fortinet.com/resources/cyberglossary/cia-triad
+
 - Confidentiality
 - Integrity
 - Availability 
@@ -32,7 +34,8 @@ Examples:
      - People
 - More complex issues
      - Who goes to the site backup?
-     - During a disaster, who is really going to the backup site?
+     - During a disaster, who is *really* going to the backup site?
      - Who is actually critical?
 
 You're *far* more likely to run out of $$$ before the security problem runs out.
+
