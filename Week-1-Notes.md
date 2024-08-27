@@ -39,3 +39,6 @@ Examples:
 
 You're *far* more likely to run out of $$$ before the security problem runs out.
 
+***
+
+If your default gateway fails you can use the static route
