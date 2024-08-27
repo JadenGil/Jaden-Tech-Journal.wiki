@@ -16,3 +16,11 @@ Once that is done on all three interfaces on both machines it should look someth
 
 **Don't forget to type `commit` and `save` after doing this or none of that will save**
 
+***
+# Setting Static Route on VyOS:
+
+To configure the static route you'll want to be in configuration mode and type the following into the command line: `set protocols static route 0.0.0.0/0 next-hop <address>`
+
+It is also important to set the DNS server which can be done in configuration mode by typing `set system name-server <address>` into the command line
+
+***REMEMBER `commit` and `save`***
