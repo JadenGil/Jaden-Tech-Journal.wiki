@@ -21,14 +21,21 @@ Once that is done on all three interfaces on both machines it should look someth
 
 To configure the static route you'll want to be in configuration mode and type the following into the command line: `set protocols static route 0.0.0.0/0 next-hop <address>`
 
-It is also important to set the DNS server which can be done in configuration mode by typing `set system name-server <address>` into the command line followed by `set service DNS forwarding allow-from 10.0.5.0` and `set service dns forwarding listen-address 10.0.5.2` and `set dns forwarding system`
+It is also important to set the DNS server which can be done in configuration mode by typing `set system name-server <address>` into the command line followed by `set service DNS forwarding allow-from 10.0.5.0/24` and `set service dns forwarding listen-address 10.0.5.2` and `set dns forwarding system`
 
 Now you should make sure to configure the NAT source rule using the following commands:
 
 `set nat source rule 10 outbound-interface eth0`
 
-`set nat source rule 10 source address 10.0.5.2/24`
+`set nat source rule 10 source address 10.0.5.2`
 
 `set nat source rule 10 translation address masquerade` 
 
-***REMEMBER `commit` and `save`***
+***REMEMBER `commit` and `save` THIS SHOULD BE DONE ON BOTH VYOS VMS!!***
+
+You should now be able to ping google.com by name and not just 8.8.8.8
+
+![image](https://github.com/user-attachments/assets/73439241-5a55-489f-aca6-daa330cc4a87)
+
+
+***
