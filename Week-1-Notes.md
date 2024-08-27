@@ -22,7 +22,6 @@ Examples:
 
 - Redundancy is expensive
 - Disaster Recovery Site Options
-     - Hot $$$, Cold $, Warm $$
      - Hot: A *MAJOR* Crisis that will cost *a lot* of money
      - Warm: A less major problem but one that should be handled ASAP - Will cost less but is still expensive
      - Cold: A low-level security issue that should be handled quickly to avoid further issues but is much cheaper than the scenarios listed above.
