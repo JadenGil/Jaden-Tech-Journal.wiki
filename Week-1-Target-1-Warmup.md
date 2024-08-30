@@ -23,4 +23,4 @@ After making the wordlist (the shorter it is the faster things will go) use the 
 
 https://www.kali.org/tools/hydra/
 
-Using hydra is pretty simple. Once you have your wordlist and you know your target in the terminal type the command `sudo hydra -l USER -P wordlist.txt -t 6 ssh://x.x.x.x` and hydra will start doing it's thing. Hydra takes a long time (especially if you're using a long wordlist) but it will eventually end and you will find out if you got the password right or not. If not- make a new wordlist and try again.
+Using hydra is pretty simple. Once you have your wordlist and you know your target in the terminal type the command `sudo hydra -l USER -P wordlist.txt -t 6 ssh://x.x.x.x` and hydra will start doing its thing. Hydra takes a long time (especially if you're using a long wordlist) but it will eventually end and you will find out if you got the password right or not. If not- make a new wordlist and try again.
