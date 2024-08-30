@@ -39,3 +39,5 @@ You should now be able to ping google.com by name and not just 8.8.8.8
 
 
 ***
+# Setting up Xubuntu LAN and WAN
+
