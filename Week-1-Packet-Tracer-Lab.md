@@ -40,3 +40,7 @@ Skiff Server Ping:
 
 ![image](https://github.com/user-attachments/assets/6d484639-c2f5-49e4-9529-2d1fb703dd8a)
 
+***
+### Website Hop-By-Hop
+
+![image](https://github.com/user-attachments/assets/4af12350-c3af-4f29-9739-67e7a88f8b8d)
