@@ -41,6 +41,18 @@ You should now be able to ping google.com by name and not just 8.8.8.8
 ***
 # Setting up Xubuntu LAN and WAN
 
+On both XUbuntu VMs you'll want to make sure the IP addresses are set (Make sure they are on the proper network adapters before doing so).
+
+To set the IP address on both machines, select the network icon near the date and time in the top right corner of the screen, select "Wired connection 1" and change the method to "manual" in the drop-down menu. From here you can select "add" and type in the corresponding IP and gateway.
+
+Xubuntu WAN:
+
+![image](https://github.com/user-attachments/assets/98bf15c2-bc3f-4191-be8b-71f2568881f0)
+
+Xubuntu LAN:
+
+![image](https://github.com/user-attachments/assets/c952e7d4-465d-4ff7-b4c3-bf17675b3644)
+
 
 ***
 # Setting up Web01:
