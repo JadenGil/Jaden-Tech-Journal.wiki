@@ -7,7 +7,7 @@ Peregrin Took: 28Peregrin
 
 ### Users with different passwords
 
-Samwise Gamgee:
+Samwise Gamgee: Mallorn79
 
 ***
 # Using RSMangler:
