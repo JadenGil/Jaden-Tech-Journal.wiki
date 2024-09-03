@@ -71,3 +71,5 @@ Getting the internet setup on Web01 should be pretty simple. Once logged in use 
 For it to work 100% right make sure that these commands have been entered:
 
 ![image](https://github.com/user-attachments/assets/5f1ff06b-7a2b-4bef-856a-3b1e7203bdfd)
+
+In order to get `curl` to work on the other machines make sure httpd is installed and running using `yum install httpd` followed by `systemctl start httpd`
