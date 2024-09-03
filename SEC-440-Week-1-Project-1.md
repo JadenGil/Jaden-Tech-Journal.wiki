@@ -47,11 +47,15 @@ To set the IP address on both machines, select the network icon near the date an
 
 Xubuntu WAN:
 
-![image](https://github.com/user-attachments/assets/98bf15c2-bc3f-4191-be8b-71f2568881f0)
+![image](https://github.com/user-attachments/assets/4cb0c55f-c34c-476d-98f6-8867c089ec89)
 
 Xubuntu LAN:
 
 ![image](https://github.com/user-attachments/assets/c952e7d4-465d-4ff7-b4c3-bf17675b3644)
+
+I'm unsure if this is the correct method but I was experiencing name translation errors and using `sudo nano /etc/resolv.conf` I changed the name servers to the following:
+
+![image](https://github.com/user-attachments/assets/c239597e-5828-4ca8-b165-a814fe60749b)
 
 
 ***
