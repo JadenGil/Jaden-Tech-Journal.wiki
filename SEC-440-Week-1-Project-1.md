@@ -57,6 +57,7 @@ I'm unsure if this is the correct method but I was experiencing name translation
 
 ![image](https://github.com/user-attachments/assets/c239597e-5828-4ca8-b165-a814fe60749b)
 
+To make sure that the network is activated make sure to select "Wired connection 1" in the network drop-down menu on the home screen
 
 ***
 # Setting up Web01:
