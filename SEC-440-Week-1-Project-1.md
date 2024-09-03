@@ -1,5 +1,7 @@
 # Configuring VyOS:
 
+High Availability Setup:
+
 Before entering the machines make sure to set the interfaces by right-clicking on the VM and selecting "edit settings". From here you can select "ADD NEW DEVICE" and under the 'Network' tab of this menu select "Network Adapter". There should now be three network adapters and they should be set as WAN, LAN, and OPT respectively. Do this on both VyOS VMs and you should be good to enter the VMs.
 
 Enter configuration mode by typing `config` in the terminal.
