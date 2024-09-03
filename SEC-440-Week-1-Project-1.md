@@ -51,7 +51,7 @@ Xubuntu WAN:
 
 Xubuntu LAN:
 
-![image](https://github.com/user-attachments/assets/c952e7d4-465d-4ff7-b4c3-bf17675b3644)
+![image](https://github.com/user-attachments/assets/503018d6-e8f5-419b-898a-b724ed2b6184)
 
 I'm unsure if this is the correct method but I was experiencing name translation errors and using `sudo nano /etc/resolv.conf` I changed the name servers to the following:
 
