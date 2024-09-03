@@ -59,6 +59,8 @@ I'm unsure if this is the correct method but I was experiencing name translation
 
 To make sure that the network is activated make sure to select "Wired connection 1" in the network drop-down menu on the home screen
 
+**IMPORTANT** Make sure to install curl by using `sudo apt update` followed by `sudo apt install curl`
+
 ***
 # Setting up Web01:
 
