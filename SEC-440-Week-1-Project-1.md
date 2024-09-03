@@ -62,3 +62,10 @@ To make sure that the network is activated make sure to select "Wired connection
 ***
 # Setting up Web01:
 
+Getting the internet setup on Web01 should be pretty simple. Once logged in use the `nmtui` command and set your address.
+
+![image](https://github.com/user-attachments/assets/7b23279c-de3a-4307-8d67-376834bb096d)
+
+For it to work 100% right make sure that these commands have been entered:
+
+![image](https://github.com/user-attachments/assets/5f1ff06b-7a2b-4bef-856a-3b1e7203bdfd)
