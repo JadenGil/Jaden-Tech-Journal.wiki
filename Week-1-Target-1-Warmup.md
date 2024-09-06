@@ -38,3 +38,26 @@ Using the steps listed above I made a short word list with words that would like
 This was the wordlist I used:
 
 ![image](https://github.com/user-attachments/assets/f8c8f8d6-deb2-4dcc-8285-babae71c8732)
+
+***
+### Dirb
+
+Dirb is an important tool to use when password cracking and It is especially helpful when trying to get access to HTTP user passwords. It shows most of the available directories on a website providing the user a wealth of information about the website.
+
+More info here: https://www.kali.org/tools/dirb/
+
+Example:
+
+![image](https://github.com/user-attachments/assets/e6513cde-a216-4a25-b223-52b7e9d11d78)
+
+***
+### HTTP User cracking:
+
+The first HTTP user I went after was Bilbo. Getting the password works the same as the others but the trick is knowing where to use the password (this is where dirb comes in handy). In this case I want to get Bilbos password so I can get access to the admin directory on 10.0.5.21.
+
+Wordlist:
+
+![image](https://github.com/user-attachments/assets/23966ecd-0107-4bc0-9808-3208cab5b129)
+
+
+
