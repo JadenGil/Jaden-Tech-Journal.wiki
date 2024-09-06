@@ -26,6 +26,9 @@ https://www.kali.org/tools/hydra/
 Using hydra is pretty simple. Once you have your wordlist and you know your target in the terminal type the command `sudo hydra -l USER -P wordlist.txt -t 6 ssh://x.x.x.x` and hydra will start doing its thing. Hydra takes a long time (especially if you're using a long wordlist) but it will eventually end and you will find out if you got the password right or not. If not- make a new wordlist and try again.
 
 ***
+![image](https://github.com/user-attachments/assets/8fe77d47-a75a-426e-a049-a40d85299d07)
+
+
 After refreshing myself with the tools by getting Peregrin's password I moved on to Samwise who had a completely different password.
 
 Using the steps listed above I made a short word list with words that would likely be Samwise's password and mangled it and then used hydra to guess the password and this was the result:
