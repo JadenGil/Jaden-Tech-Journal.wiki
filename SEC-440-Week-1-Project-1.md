@@ -75,3 +75,16 @@ For it to work 100% right make sure that these commands have been entered:
 ![image](https://github.com/user-attachments/assets/5f1ff06b-7a2b-4bef-856a-3b1e7203bdfd)
 
 In order to get `curl` to work on the other machines make sure httpd is installed and running using `yum install httpd` followed by `systemctl enable httpd` and finally `systemctl start httpd`
+
+***
+# Reflection
+
+While there wasn't a lot of new information that I learned in this lab it was an excellent warm-up for the rest to come. Prior to this lab I had only used VyOS a handful of times and my previous experience was less than enjoyable but this time I really took my time and made sure to take in as much information as I could about how to work with this operating system. I remember in the past that the NAT rules caused me a lot of trouble but this time I was able to gain a much stronger understanding of the rules and what could be causing issues.
+
+Issues I ran into:
+
+1. Some of the VMs wouldn't properly connect to the internet because I had 2 nameservers set when I only needed one so I had to go back through and make sure the only name server on VyOS01 was `10.0.17.2`
+
+2. I ran into a lot of issues with web01 connecting to the internet, allowing SSH, and running HTTP but it turns out that I had made a silly mistake by setting the wrong gateway and DNS as well as not installing either of the services stated above- I had believed that they were pre-installed on the system and while SSH is, HTTP is not.
+
+3. Xubuntu-LAN wasn't able to get an internet connection for a long time but this was because of the previously mentioned nameserver issue and on top of that the gateway and DNS were also wrong
