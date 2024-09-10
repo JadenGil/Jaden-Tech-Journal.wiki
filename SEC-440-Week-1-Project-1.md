@@ -44,6 +44,50 @@ You should now be able to ping google.com by name and not just 8.8.8.8
 
 High availability settings link: https://www.dpcvirtualtips.com/basic-vrrp-configuration-on-vyos/ 
 
+Settings on VyOS01:
+
+`configure`
+
+`set high-availability vrrp group J-VM hello-source-address 10.10.10.2`
+
+`set high-availability vrrp group int interface eth0`
+
+`set high-availability vrrp group int peer-address 10.0.5.3`
+
+`set high-availability vrrp group int no-preempt`
+
+`set high-availability vrrp group int priority 200`
+
+`set high-availability vrrp group int address 10.0.5.100/24`
+
+`set high-availability vrrp group int vrid 10`
+
+`commit`
+
+`save`
+
+Settings for VyOS02:
+
+`configure`
+
+`set high-availability vrrp group int hello-source-address 10.0.5.3`
+
+`set high-availability vrrp group int interface eth1`
+
+`set high-availability vrrp group int peer-address 10.0.5.2`
+
+`set high-availability vrrp group int no-preempt`
+
+`set high-availability vrrp group int priority 100`
+
+`set high-availability vrrp group int address 10.0.5.100/24`
+
+`set high-availability vrrp group int vrid 10`
+
+`commit`
+
+`save`
+
 ***
 # Setting up Xubuntu LAN and WAN
 
