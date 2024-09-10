@@ -39,6 +39,9 @@ You should now be able to ping google.com by name and not just 8.8.8.8
 
 ![image](https://github.com/user-attachments/assets/73439241-5a55-489f-aca6-daa330cc4a87)
 
+***
+# Setting up high availability
+
 High availability settings link: https://www.dpcvirtualtips.com/basic-vrrp-configuration-on-vyos/ 
 
 ***
