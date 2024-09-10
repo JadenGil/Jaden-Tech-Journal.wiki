@@ -88,6 +88,12 @@ Settings for VyOS02:
 
 `save`
 
+VyOS01 VRRP Functioning:
+
+
+
+VyOS02 VRRP Working
+
 ***
 # Setting up Xubuntu LAN and WAN
 
