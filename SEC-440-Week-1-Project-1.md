@@ -90,9 +90,11 @@ Settings for VyOS02:
 
 VyOS01 VRRP Functioning:
 
-
+![VRRP](https://github.com/user-attachments/assets/84ca33d8-f2be-4a27-804a-94587984d96d)
 
 VyOS02 VRRP Working
+
+![image](https://github.com/user-attachments/assets/61929fd0-218e-43e9-9300-f95185fdeeb9)
 
 ***
 # Setting up Xubuntu LAN and WAN
