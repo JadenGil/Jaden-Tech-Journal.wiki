@@ -87,3 +87,9 @@ index.html file on web2:
 Homepage on Google via Xubuntu:
 
 ![image](https://github.com/user-attachments/assets/e5186f2f-929b-4551-a25c-9a412cdf8647)
+
+***
+# Installing Haproxy:
+
+Sources: https://www.liquidweb.com/blog/how-to-install-and-configure-haproxy-on-centos-7/
+
