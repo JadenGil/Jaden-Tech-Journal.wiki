@@ -66,3 +66,24 @@ Use curl from xubuntu-wan to the VIP of the load balancers to verify that traffi
 6.2.3. Bring down the active load balancer and verify that traffic is still routed correctly through the standby load balancer.
 
 ***
+
+WAN pinging OPT Test before fully getting started:
+
+![image](https://github.com/user-attachments/assets/1e1f2ed2-9fa3-4b45-8d17-a296cb003f7c)
+
+On Web02 I logged in and set the proper IP address using `NMTUI`
+
+![image](https://github.com/user-attachments/assets/7f0ffb3b-4e74-4cd0-9255-628458168a72)
+
+Both Web machines should be using "LAN" primarily.
+
+To make sure that Web2 had its website up and running I installed httpd with `yum install httpd` and made sure to add it to the firewall with `sudo firewall-cmd --add-service=http --permanent` and `sudo firewall-cmd --reload` and once HTTP was installed I edited the index.html file and made the homepage for the website
+
+index.html file on web2:
+
+![image](https://github.com/user-attachments/assets/1f79eb0b-a279-4f0b-baa6-47095464a663)
+
+
+Homepage on Google via Xubuntu:
+
+![image](https://github.com/user-attachments/assets/e5186f2f-929b-4551-a25c-9a412cdf8647)
