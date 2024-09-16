@@ -1,2 +1,5 @@
 * [[Week 1 Assignment 1 Kali]]
 * [[Week 1 Target 1 Warmup]]
+* [[Week 2 Lab 2.1]]
+* [[Week 2 Lab 2.2]]
+* [[Week 2 Lab Bifur]]
