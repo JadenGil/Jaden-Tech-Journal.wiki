@@ -13,7 +13,7 @@
 * [[NET-330-01]]
 * [[SEC-440-01]]
 * [[INTERNSHIP COURSE]]
-
+* [[CAPSTONE]]
 
 
 
