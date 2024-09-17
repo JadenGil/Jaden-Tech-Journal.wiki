@@ -107,3 +107,32 @@ This is my .cfg file for both Web01 and Web02:
 
 Once this is all set up ***TAKE A SNAPSHOT OF THE VM***
 
+***
+# Keepalived:
+
+The link above walks through the process of installation and setup so I'll share the screen caps of my conf files and show that each machine is properly running on a VIP.
+
+Web01 conf file:
+
+![image](https://github.com/user-attachments/assets/1d04e081-e00e-4965-926e-a69845f69115)
+
+
+Web02 conf file:
+
+![image](https://github.com/user-attachments/assets/1be2504c-d3f9-41fa-bce3-c4888b366b60)
+
+VIP on Web02:
+
+![image](https://github.com/user-attachments/assets/a2ed8a0a-3bf4-4367-b01e-54b7d7796c76)
+
+
+VIP on Web01:
+
+![image](https://github.com/user-attachments/assets/4fb221da-cf44-4fd3-8046-8ff1c9865ff3)
+
+***
+
+
+
+
+
