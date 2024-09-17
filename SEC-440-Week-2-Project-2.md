@@ -93,3 +93,17 @@ Homepage on Google via Xubuntu:
 
 Sources: https://www.liquidweb.com/blog/how-to-install-and-configure-haproxy-on-centos-7/
 
+Installation of haproxy is more of the same when it comes to installation but there are a few important things to note.
+
+Under no circumstances should HTTP be running at the same time as haproxy or it would be able to bind port 80
+
+Syntax is incredibly important when making the .cfg file it is important to check all of the syntax before everything else
+
+If needed it might be a good idea to restart the machine but when it boots back up make sure to `systemctl stop httpd` again and it should work!
+
+This is my .cfg file for both Web01 and Web02:
+
+![image](https://github.com/user-attachments/assets/c457d273-42d7-40d7-b041-6a689df74375)
+
+Once this is all set up ***TAKE A SNAPSHOT OF THE VM***
+
