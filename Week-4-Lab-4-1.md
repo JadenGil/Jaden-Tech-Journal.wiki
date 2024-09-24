@@ -17,27 +17,37 @@ Establishing the Serial Connection: After I configured the settings, I returned 
 
 To configure the interface as an access port and assign it to a VLAN, I followed these steps:
 
+``enable``
+``configure terminal``
+
+``interface <interface_id>``
+
+`switchport mode access`
+
+`switchport access vlan 100`
+
 `enable`
 `configure terminal`
 
-`interface <interface_id>`
+`interface vlan <vlan_number>`
 
-switchport mode access
+`ip address <ip_address> <subnet_mask>`
 
-switchport access vlan 100
+`interface vlan 10`
 
-enable
-configure terminal
+`ip address 192.168.1.1 255.255.255.0`
 
-interface vlan <vlan_number>
+`configure terminal`
 
-ip address <ip_address> <subnet_mask>
+`hostname <new_hostname>`
 
-interface vlan 10
+`switchport trunk encapsulation dot1q`
 
-ip address 192.168.1.1 255.255.255.0
+`switchport mode trunk`
 
-configure terminal
+`no shutdown`
 
-hostname <new_hostname>
+`configure terminal`
+
+`ip route 192.168.11.0 255.255.255.0 198.162.11.0`
 
