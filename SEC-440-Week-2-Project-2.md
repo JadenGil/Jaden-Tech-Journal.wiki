@@ -247,6 +247,16 @@ backend my_backend
   server server2 10.0.5.101:80 check
 ```
 
+Install keepalived using `sudo apt install keepalived -y` on both machines.
+
+HA1 Keepalived settings:
+
+![image](https://github.com/user-attachments/assets/00456bcc-8777-422d-a97c-3f4d1b522de5)
+
+HA2 Keepalived settings:
+
+![image](https://github.com/user-attachments/assets/988f4999-6bec-4a63-8064-4944cf48e7ec)
+
 
 
 
