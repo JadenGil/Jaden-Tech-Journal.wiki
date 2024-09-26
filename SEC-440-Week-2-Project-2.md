@@ -22,7 +22,6 @@ Set up HAProxy configuration to balance traffic between web01 and web02. Ensure 
 
 3. Set Up High Availability for Load Balancers
 
-
 3.1. Install and Configure keepalive
 
 Install the keepalived service on both load balancer servers.
@@ -66,6 +65,87 @@ Use curl from xubuntu-wan to the VIP of the load balancers to verify that traffi
 6.2.3. Bring down the active load balancer and verify that traffic is still routed correctly through the standby load balancer.
 
 ***
+# High availability setup:
+
+I discussed the settings for High-Availability in the previous lab but I'll show a bit more info here.
+
+Link to the guide: https://www.dpcvirtualtips.com/basic-vrrp-configuration-on-vyos/
+
+Commands that I used:
+
+`configure`
+
+`set high-availability vrrp group LAN hello-source-address 10.0.5.5`
+
+`set high-availability vrrp group LAN interface eth1`
+
+`set high-availability vrrp group LAN peer-address 10.0.5.3`
+
+`set high-availability vrrp group LAN no-preempt`
+
+`set high-availability vrrp group LAN priority 200`
+
+`set high-availability vrrp group LAN address 10.0.5.1/24`
+
+`set high-availability vrrp group LAN vrid 10`
+
+`commit`
+
+`save`
+
+Backup commands:
+
+`configure`
+
+`set high-availability vrrp group LAN hello-source-address 10.0.5.3`
+
+`set high-availability vrrp group LAN interface eth1`
+
+`set high-availability vrrp group LAN peer-address 10.0.5.2`
+
+`set high-availability vrrp group LAN no-preempt`
+
+`set high-availability vrrp group LAN priority 100`
+
+`set high-availability vrrp group LAN address 10.0.5.1/24`
+
+`set high-availability vrrp group LAN vrid 10`
+
+`commit`
+
+`save`
+
+When setting up the WAN and OPT groups on each of the machines you only need to include the following:
+
+`configure`
+
+`set high-availability vrrp group WAN interface eth0`
+
+`set high-availability vrrp group WAN no-preempt`
+
+`set high-availability vrrp group WAN priority 200`
+
+`set high-availability vrrp group WAN address 10.0.17.108/24`
+
+`set high-availability vrrp group WAN vrid 158`
+
+`commit`
+
+`save`
+
+OPT will have a VRID of 20 on both ends.
+
+What the groups should look like after setup:
+
+Vyos1:
+
+![image](https://github.com/user-attachments/assets/6da1dd04-5b08-4689-b1ea-6694f4f9a798)
+
+Vyos2:
+
+![image](https://github.com/user-attachments/assets/f23d7844-a997-4571-a3d9-4d1f473a9c3d)
+
+***
 
 WAN pinging OPT Test before fully getting started:
 
@@ -89,46 +169,27 @@ Homepage on Google via Xubuntu:
 ![image](https://github.com/user-attachments/assets/e5186f2f-929b-4551-a25c-9a412cdf8647)
 
 ***
-# Installing Haproxy:
+# Setting up HA1 and 2
 
-Sources: https://www.liquidweb.com/blog/how-to-install-and-configure-haproxy-on-centos-7/
+The network adapter on both machines should be set to OPT before powering on.
 
-Installation of haproxy is more of the same when it comes to installation but there are a few important things to note.
+Once powered on we'll wanna set up the .yaml file for netplan so we can get access too the internet.
 
-Under no circumstances should HTTP be running at the same time as haproxy or it would be able to bind port 80
+using `sudo nano /etc/netplan/00-installer-config.yaml` we can set it up to look like this:
 
-Syntax is incredibly important when making the .cfg file it is important to check all of the syntax before everything else
+HA1:
 
-If needed it might be a good idea to restart the machine but when it boots back up make sure to `systemctl stop httpd` again and it should work!
+![image](https://github.com/user-attachments/assets/68a026b6-7362-4172-b9d4-279d65174701)
 
-This is my .cfg file for both Web01 and Web02:
+HA2:
 
-![image](https://github.com/user-attachments/assets/c457d273-42d7-40d7-b041-6a689df74375)
+![image](https://github.com/user-attachments/assets/0e7cbded-d177-49e5-838f-1153d1b856d4)
 
-Once this is all set up ***TAKE A SNAPSHOT OF THE VM***
+These won't be able to ping anything outside of the network until we update the NAT destination and source rules on the VyOS machines. The new NAT rules should look like this on both machines:
 
-***
-# Keepalived:
+![image](https://github.com/user-attachments/assets/c16bcc9a-05f7-495b-972c-45a7ce4cd41b)
 
-The link above walks through the process of installation and setup so I'll share the screen caps of my conf files and show that each machine is properly running on a VIP.
-
-Web01 conf file:
-
-![image](https://github.com/user-attachments/assets/1d04e081-e00e-4965-926e-a69845f69115)
-
-
-Web02 conf file:
-
-![image](https://github.com/user-attachments/assets/1be2504c-d3f9-41fa-bce3-c4888b366b60)
-
-VIP on Web02:
-
-![image](https://github.com/user-attachments/assets/a2ed8a0a-3bf4-4367-b01e-54b7d7796c76)
-
-
-VIP on Web01:
-
-![image](https://github.com/user-attachments/assets/4fb221da-cf44-4fd3-8046-8ff1c9865ff3)
+now on both HA machines enter `sudo netplan apply` and you'll have internet!
 
 ***
 
