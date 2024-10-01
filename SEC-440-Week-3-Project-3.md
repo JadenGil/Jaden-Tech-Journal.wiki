@@ -44,7 +44,25 @@ https://www.linode.com/docs/guides/how-to-set-up-mariadb-galera-clusters-on-ubun
 
 Before doing any of this it is important to make a new database in mariadb by using the commands `sudo mariadb` followed by `CREATE DATABASE 'DB_NAME';`
 
+We will need to set up the `galera.cnf` file for all of the machines that will be used. This is what mine looks like on the primary machine:
+
+![image](https://github.com/user-attachments/assets/b6c04923-136d-435d-ac5a-f80a2bdf88ac)
+
+This is the cnf file on the secondary machine:
+
+![image](https://github.com/user-attachments/assets/39338b6b-63f2-4875-b24a-d78f16fec77b)
+
+It should be noted that the `wsrep_node_name` section of the cnf file should always be unique to each machine. ***NEVER USE THE SAME NAME TWICE***
+
+Once the cnf files are configured enter `sudo systemctl stop mariadb` on all of the machines and back on the primary machine enter `sudo galera_new_cluster` This command will initialize the cluster based on the parameters that we set when we made the cnf files. This command will also start mariadb automatically so no need to start it again. (That only applies the primary machine you'll still need to enter `sudo systemctl start mariadb` on the other machines)
+
+After that has been done enter `sudo mysql -u root -p -e "SHOW STATUS LIKE 'wsrep_cluster_size'"` and you should get the following result:
+
 ![image](https://github.com/user-attachments/assets/e13dfa7f-2f12-497f-bd0d-041d0611869e)
+
+Run those commands on all the machines to make sure that they all have access to the database and are connected.
+
+Validate galera using the following commands:
 
 ![image](https://github.com/user-attachments/assets/7d503dd0-721e-431a-8239-9e66f5c7b468)
 
