@@ -40,4 +40,9 @@ Make sure to do this on all 3 machines.
 
 Guides used:
 
+https://www.linode.com/docs/guides/how-to-set-up-mariadb-galera-clusters-on-ubuntu-2204/
+
+Before doing any of this it is important to make a new database in mariadb by using the commands `sudo mariadb` followed by `CREATE DATABASE 'DB_NAME';`
+
+![image](https://github.com/user-attachments/assets/e13dfa7f-2f12-497f-bd0d-041d0611869e)
 
