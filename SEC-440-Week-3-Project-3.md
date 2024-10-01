@@ -24,8 +24,9 @@ To start enter the following on all 3 machines:
 
 ```
 sudo apt update
-sudo apt install mariadb-server
+sudo apt install mariadb-server mariadb-client -y
 sudo mysql_secure_installation
+sudo apt install galera-4
 ```
 
 (You should probably do one machine at a time to ensure everything is properly set up)
@@ -35,7 +36,8 @@ Once those commands are entered you'll be prompted to answer a handful of questi
 Make sure to do this on all 3 machines.
 
 ***
-# Setting Up MariaDB:
+# Setting Up Galera:
 
+Guides used:
 
 
