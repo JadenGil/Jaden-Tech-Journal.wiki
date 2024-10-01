@@ -70,4 +70,18 @@ When all is set and done enter the following commands to configure the firewall:
 
 ![image](https://github.com/user-attachments/assets/bd5bf93d-ba31-4590-9d56-466639ba8a7d)
 
-***NOTE***: This is not the best security practice you should usually set what IP to allow from on each of the active nodes but for the sake of simplicity I chose to allow from all IP's in this case. YOU SHOULD NEVER DO THIS IN A WORK/PUBLIC ENVIORNMENT
+***NOTE***: This is not the best security practice you should usually set what IP to allow from on each of the active nodes but for the sake of simplicity I chose to allow from all IPs in this case. YOU SHOULD NEVER DO THIS IN A WORK/PUBLIC ENVIRONMENT
+
+***
+# Giving U1-3 VIPs
+
+Back on both the HA machines that run HAProxy add the following lines to both cfg files
+
+![image](https://github.com/user-attachments/assets/4267a444-127c-4930-93fa-1b302134f8dd)
+
+Make sure they're valid using `sudo haproxy -f /etc/haproxy/haproxy.cfg -c` you might get a warning but if it says "file valid" you're fine.
+
+Last things to do before moving forward are adding the ports listed in the "Setting up Galera" section to the firewall on both HA machines. Then restart HAProxy and go to the Xubuntu LAN machine and run the following:
+
+![image](https://github.com/user-attachments/assets/c8658721-a45a-499f-8eb8-7ab979a20c7a)
+
