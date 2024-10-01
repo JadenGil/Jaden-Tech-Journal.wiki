@@ -46,3 +46,10 @@ Before doing any of this it is important to make a new database in mariadb by us
 
 ![image](https://github.com/user-attachments/assets/e13dfa7f-2f12-497f-bd0d-041d0611869e)
 
+![image](https://github.com/user-attachments/assets/7d503dd0-721e-431a-8239-9e66f5c7b468)
+
+When all is set and done enter the following commands to configure the firewall:
+
+![image](https://github.com/user-attachments/assets/bd5bf93d-ba31-4590-9d56-466639ba8a7d)
+
+***NOTE***: This is not the best security practice you should usually set what IP to allow from on each of the active nodes but for the sake of simplicity I chose to allow from all IP's in this case. YOU SHOULD NEVER DO THIS IN A WORK/PUBLIC ENVIORNMENT
