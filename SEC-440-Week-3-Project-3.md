@@ -86,9 +86,10 @@ Last things to do before moving forward are adding the ports listed in the "Sett
 ![image](https://github.com/user-attachments/assets/c8658721-a45a-499f-8eb8-7ab979a20c7a)
 
 ***
-# Installing WordPress
+# Installing MediaWiki
 
 Guide used:
 
+https://www.digitalocean.com/community/tutorials/how-to-install-mediawiki-on-centos-7
 
-Back on the Web machines 
+Back on the Web machines it's time to install mediawiki
