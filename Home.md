@@ -14,6 +14,7 @@
 * [[SEC-440-01]]
 * [[INTERNSHIP COURSE]]
 * [[CAPSTONE]]
+* [[SEC-300]]
 
 
 
