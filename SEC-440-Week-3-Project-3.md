@@ -93,3 +93,8 @@ Guide used:
 https://www.digitalocean.com/community/tutorials/how-to-install-mediawiki-on-centos-7
 
 Back on the Web machines it's time to install mediawiki
+
+***
+#Video Submission
+
+https://youtu.be/72c-bgkBwf0
