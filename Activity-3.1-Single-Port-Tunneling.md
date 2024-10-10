@@ -28,7 +28,22 @@ Deliverable 2:
 
 Step 2:
 
-Using a root user I made a fake user that will only be able to ssh via public key
+Using a root user I made a fake user that will only be able to ssh via public key:
 
+![image](https://github.com/user-attachments/assets/22c8ed1a-3e76-4ea9-b6e5-342c4b8f5f22)
+
+Gave trashusr a password with `passwd` command:
+
+![image](https://github.com/user-attachments/assets/5ac52cc6-33e8-4e95-bc3d-f6950f00d64a)
+
+Step 3:
+
+![image](https://github.com/user-attachments/assets/4bdd4e76-e867-4924-a5da-427d3e26ba79)
+
+Deliverable 3:
+
+For some reason trashusr always demanded a password to ssh even with the proper command so I made a new user following the exact same steps and this one worked:
+
+![image](https://github.com/user-attachments/assets/09538c23-7b82-41cc-a50e-c9975ea7be04)
 
 
