@@ -35,3 +35,35 @@ Connected FS01 to the internet:
 
 AD01 Connected to the internet:
 
+![image](https://github.com/user-attachments/assets/94352139-30cb-4340-b6ee-b07801537f60)
+
+***
+# Creating an admin account and domain on AD01:
+
+Guide Used:
+
+https://www.whitewinterwolf.com/posts/2017/09/26/how-to-create-an-active-directory-domain/
+
+In Server manager click on the flag icon (there should be a yellow alert on it if not just wait for things to load) and you should get the option to Promote the server to a domain controller:
+
+![image](https://github.com/user-attachments/assets/80d653f5-d744-4d8d-a7a4-2355eebc304a)
+
+After that you'll want to make a new forest and give it a name. Mine is jaden.local
+
+![image](https://github.com/user-attachments/assets/cba11a83-4e4b-427e-8958-c6b37b209145)
+
+There will be some other steps but the wizard will walk you through them when you install everything the computer will reset.
+
+With jaden.local made I did a test ping on AD01 to make sure it was live:
+
+![image](https://github.com/user-attachments/assets/d7d12291-0e0b-4385-8eea-59c5a938f547)
+
+Created an administrative user:
+
+![image](https://github.com/user-attachments/assets/c18d7342-e332-4222-a825-ad8d24dd9ec6)
+
+Created a domain user:
+
+![image](https://github.com/user-attachments/assets/21fb16f1-a307-44a1-a0fb-7c62c53f0af5)
+
+
