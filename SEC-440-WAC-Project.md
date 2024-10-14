@@ -25,4 +25,13 @@ FS01:
 
 Set to updates to manual
 
+Set hostname to FS01:
+
+![image](https://github.com/user-attachments/assets/d77cecfa-22b3-422e-a8ff-d0cd0d3a65af)
+
+Connected FS01 to the internet:
+
+![image](https://github.com/user-attachments/assets/198adfc5-37ae-4117-8db7-42604c59dfa6)
+
+AD01 Connected to the internet:
 
