@@ -66,4 +66,23 @@ Created a domain user:
 
 ![image](https://github.com/user-attachments/assets/21fb16f1-a307-44a1-a0fb-7c62c53f0af5)
 
+***
+# Adding FS01 to the domain:
 
+In order to add FS01 to the domain it is important to change the systems DNS to the IP address of AD01 which is 10.0.5.5:
+
+![image](https://github.com/user-attachments/assets/30a629e8-4b51-4785-a0d0-e8bc1afee5cd)
+
+Once this is done you can enter PowerShell and go into sconfig and select `1` to add FS01 to jaden.local after following the steps the computer will reset and you'll be in jaden.local:
+
+![image](https://github.com/user-attachments/assets/584fc7df-d93f-4191-bc1b-29f84954918a)
+
+
+Test ping to show connectivity:
+
+![image](https://github.com/user-attachments/assets/ea063ac8-d65c-4f16-bcbb-76545181aace)
+
+***
+# Adding wks1 to the domain:
+
+Guide used:
