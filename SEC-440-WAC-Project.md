@@ -91,7 +91,6 @@ https://www.itechguides.com/join-windows-10-to-domain/
 
 This is a little more complicated than FS01 since wks1 doesn't allow you to enter sconfig but to start off it is important to make the DNS on wks1 the IP address of ad01
 
-
 From the desktop enter control pannel > Select "System and Security" > Select "System" > Select "Change Settings" >  Select "Change"
 
 Enter the following:
@@ -105,3 +104,27 @@ Ping to ensure connectivity:
 ![image](https://github.com/user-attachments/assets/e9d37f70-8a39-4608-a58b-84736476d873)
 
 ***
+# Deliverable 1 Installing Windows Admin Center on FS01:
+
+Guide Used:
+
+https://petri.com/how-to-install-and-use-windows-admin-center/
+
+The first thing that FS01 will need is a browser to access Windows Admin Center. To Intall that I went into powershell and entered the following command:
+
+`$LocalTempDir = $env:TEMP; $ChromeInstaller = "ChromeInstaller.exe"; (new-object System.Net.WebClient).DownloadFile('http://dl.google.com/chrome/install/375.126/chrome_installer.exe', "$LocalTempDir\$ChromeInstaller"); & "$LocalTempDir\$ChromeInstaller" /silent /install; $Process2Monitor = "ChromeInstaller"; Do { $ProcessesFound = Get-Process | ?{$Process2Monitor -contains $_.Name} | Select-Object -ExpandProperty Name; If ($ProcessesFound) { "Still running: $($ProcessesFound -join ', ')" | Write-Host; Start-Sleep -Seconds 2 } else { rm "$LocalTempDir\$ChromeInstaller" -ErrorAction SilentlyContinue -Verbose } } Until (!$ProcessesFound)`
+
+Then go to microsoft.com/en-us/evalcenter/download-windows-admin-center
+
+And download Windows Admin Center and run the msi file.
+
+When in the setup wizard it's okay to select the default options unless this is being used for something more specific but for the sake of simplicity I'll just be using the defaults. Once the wizard finishes install you should see this:
+
+![image](https://github.com/user-attachments/assets/91f9d4f0-6bee-4681-9337-6ed2f7d24d93)
+
+Opening that webpage will bring you to this page:
+
+![image](https://github.com/user-attachments/assets/c4979240-8813-4acc-ac60-c9758bf19b5c)
+
+(NOTE: You will be prompted to log in for this just use the username and password for the admin account)
+
