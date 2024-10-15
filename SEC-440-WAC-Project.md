@@ -86,3 +86,22 @@ Test ping to show connectivity:
 # Adding wks1 to the domain:
 
 Guide used:
+
+https://www.itechguides.com/join-windows-10-to-domain/
+
+This is a little more complicated than FS01 since wks1 doesn't allow you to enter sconfig but to start off it is important to make the DNS on wks1 the IP address of ad01
+
+
+From the desktop enter control pannel > Select "System and Security" > Select "System" > Select "Change Settings" >  Select "Change"
+
+Enter the following:
+
+![image](https://github.com/user-attachments/assets/33a6f987-5679-4078-9232-1e7f68c6d2c6)
+
+The computer will reset and you'll be part of the domain!
+
+Ping to ensure connectivity:
+
+![image](https://github.com/user-attachments/assets/e9d37f70-8a39-4608-a58b-84736476d873)
+
+***
