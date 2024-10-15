@@ -128,3 +128,23 @@ Opening that webpage will bring you to this page:
 
 (NOTE: You will be prompted to log in for this just use the username and password for the admin account)
 
+Deliverable:
+
+![image](https://github.com/user-attachments/assets/2abc208c-5737-4ab6-95db-ea65ddb3e790)
+
+***
+# Deliverable 2 Adding WAC Extensions:
+
+Adding the extensions was simple after I added my Admin user to the `Domain Admins` group in AD;UC
+
+Just select Settings > Extensions > Select desired extension > Install > Wait for them to install and refresh
+
+Deliverable 2:
+
+![image](https://github.com/user-attachments/assets/72da3f72-b783-4635-a85f-ed6346030acf)
+
+![image](https://github.com/user-attachments/assets/719fd9a5-da9f-4646-a843-316b5c38dd7f)
+
+***
+# Deliverable 3 Remote Powershell access:
+
