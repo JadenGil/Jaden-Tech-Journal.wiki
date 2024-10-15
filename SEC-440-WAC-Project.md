@@ -148,3 +148,10 @@ Deliverable 2:
 ***
 # Deliverable 3 Remote Powershell access:
 
+This part was really simple. Log into AD01 on WAC and Powershell is an option on the tool bar. log in and you're good:
+
+![image](https://github.com/user-attachments/assets/24c1da4b-79c8-485a-84a1-2bd77923de18)
+
+***
+# Deliverable 4 WAC remote connection to WKS1:
+
