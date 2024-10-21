@@ -27,4 +27,21 @@ I added the users regularuser, switcheduser, guestuser, and restricteduser on we
 
 ![image](https://github.com/user-attachments/assets/d090f78d-5ab4-40b9-83d0-550a24575a9f)
 
+Deliverable 2:
+
+This is  the process for sshd on SELinux
+
+![image](https://github.com/user-attachments/assets/8153d2fb-a78d-4267-8a79-3c37f34e7f3f))
+
+
+Deliverable 3:
+
+
+Deliverable 4:
+
+![image](https://github.com/user-attachments/assets/fc11eeb3-224d-4dce-a58d-b23332acd3de)
+
+
+Deliverable 5:
+
 
