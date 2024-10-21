@@ -36,12 +36,61 @@ This is  the process for sshd on SELinux
 
 Deliverable 3:
 
+![image](https://github.com/user-attachments/assets/ff8c75a8-262c-4290-b8c8-2f4afb19d7ca)
 
 Deliverable 4:
 
 ![image](https://github.com/user-attachments/assets/fc11eeb3-224d-4dce-a58d-b23332acd3de)
 
-
 Deliverable 5:
+
+to copy the contents of /etc/redhat-releases I used the command `cat /etc/redhat-releases >> /var/www/html/index.html` the version reflected is 8.6 and from what I can tell the command pastes exactly what is in the given file to the index file and it is displayed as normal text on the webpage.
+
+When I look at the index.html file this is what it looks like:
+
+![image](https://github.com/user-attachments/assets/c70405b2-0268-4b19-9eda-8550849e38a9)
+
+This suggests that all that is happening is a simple copy-paste from the file and nothing more
+
+Using my sudo user "Jaden" I made the file userhost.txt and moved it into `/var/www/html`
+
+![image](https://github.com/user-attachments/assets/74f0a28f-58cc-4d58-8e53-7a267975f6ea)
+
+And when I navigate to that page on the `10.0.5.100` website it says I don't have permissions
+
+![image](https://github.com/user-attachments/assets/7c7e0551-d6d0-4597-acff-8840abd2768c)
+
+Deliverable 6a:
+
+The file type on `userhost.txt` is `user_home_t` which is not the correct file type that should be used in a web directory.
+
+![image](https://github.com/user-attachments/assets/57908495-e0ff-4b7a-963e-90290f08031a)
+
+Deliverable 6b:
+
+When moving the file `userhost.txt` the SELinux context stays the same as it was before the file was moved. So since it was originally made in my home directory it has the context of `user_home_t` after moving it into `/var/www/html`
+
+Deliverable 7:
+
+This change was made using the command `sudo restorecon -v /var/www/html/userhost.txt` followed by `sudo chcon -t httpd_sys_content_t /var/www/html/userhost.txt`
+
+![image](https://github.com/user-attachments/assets/4cd0a7c6-329e-462c-a4b0-024ca805a1ea)
+
+***
+# Enabling user directories for apache:
+
+In the file highlighted in the photo make sure the circled content is uncommented (It should be by default but it's better to check)
+
+![image](https://github.com/user-attachments/assets/c707d5e8-5aac-4d00-a3eb-e9888e2c74a5)
+
+Make the dir `public_html` I made it using the command `mkdir /home/Jaden/public_html`
+
+Running the commands `chmod 755 /home/Jaden` and `chmod 755 /home/Jaden/public_html` will ensure that the correct permissions are set.
+
+Running `sudo semanage fcontext -a -t httpd_user_content_t "/home/*/public_html(/.*)?"` is used to modify the SELinux file context configuration.
+
+![image](https://github.com/user-attachments/assets/b8683e49-7fa5-49c5-ac91-aa85cf9b72fe)
+
+Follow this command with `sudo restorecon -Rv /home/*/public_html`
 
 
