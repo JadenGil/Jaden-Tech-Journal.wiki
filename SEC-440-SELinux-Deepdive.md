@@ -79,6 +79,10 @@ This change was made using the command `sudo restorecon -v /var/www/html/userhos
 ***
 # Enabling user directories for apache:
 
+To start I checked the books by using the commands `sudo getsebool httpd_enable_homedirs` `sudo getsebool httpd_read_user_content`
+
+They should both be off at the moment so to turn them on I used the following commands `sudo setsebool -P httpd_enable_homedirs on` `sudo setsebool -P httpd_read_user_content on`
+
 In the file highlighted in the photo make sure the circled content is uncommented (It should be by default but it's better to check)
 
 ![image](https://github.com/user-attachments/assets/c707d5e8-5aac-4d00-a3eb-e9888e2c74a5)
@@ -92,5 +96,18 @@ Running `sudo semanage fcontext -a -t httpd_user_content_t "/home/*/public_html(
 ![image](https://github.com/user-attachments/assets/b8683e49-7fa5-49c5-ac91-aa85cf9b72fe)
 
 Follow this command with `sudo restorecon -Rv /home/*/public_html`
+
+Finally enter the command `sudo chcon -R -t httpd_user_content_t /home/*/public_html` and `systemctl restart httpd`
+
+And the directory will be read on the website
+
+Deliverable 8:
+
+![image](https://github.com/user-attachments/assets/f39aeb73-dcaa-4467-9e3c-caaeb9256860)
+
+***
+
+
+
 
 
