@@ -106,8 +106,46 @@ Deliverable 8:
 ![image](https://github.com/user-attachments/assets/f39aeb73-dcaa-4467-9e3c-caaeb9256860)
 
 ***
+# Changing to SSH port 2222
+
+To start this section go into sshd_config file using `sudo vi /etc/ssh/sshd_config` and uncomment and change the port as shown in the picture:
+
+![image](https://github.com/user-attachments/assets/960dc59c-8807-479b-ad5f-b01ea9daf9fb)
+
+Check and update the ssh port using `sudo semanage port -l | grep ssh` and `sudo semanage port -a -t ssh_port_t -p tcp 2222`
+
+![image](https://github.com/user-attachments/assets/195bd231-5441-4524-9a02-d86bf3db2fbb)
+
+Update the firewall to allow port 2222:
+
+![image](https://github.com/user-attachments/assets/b55e01a0-6c35-4980-bfe6-d3e8ac48384f)
+
+Deliverable 9:
+
+![image](https://github.com/user-attachments/assets/9671fcab-3458-44eb-a23d-a969a04da558)
+
+***
+# Preventing SU:
+
+Deliverable 10:
+
+![image](https://github.com/user-attachments/assets/a6571970-178d-4715-a211-98753be2915f)
+
+
+***
+# Removing Guest EXE privs:
 
 
 
+![image](https://github.com/user-attachments/assets/aa4bc6d7-9262-4b45-83d9-0642990e7586)
 
 
+Deliverable 11:
+
+![image](https://github.com/user-attachments/assets/bf98f813-b2c4-4802-89f8-24de64ffcb10)
+
+
+***
+# Deliverable 12:
+
+![image](https://github.com/user-attachments/assets/0a141c20-dd60-453e-a161-bba90e236155)
