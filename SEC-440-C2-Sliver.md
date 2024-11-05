@@ -25,7 +25,38 @@ note: if there is an `ign` next to a file being downloaded on the terminal that 
 Restart the network and the box will now be connected to the internet and we can move forward.
 
 ***
-# Installing Sliver C2:
+# Installing and working with Sliver:
 
 Installed Sliver using `sudo apt install sliver --fix-missing`
+
+To get into Sliver enter `sliver-server`:
+
+![image](https://github.com/user-attachments/assets/61180543-e107-48d0-85f9-76c09d120552)
+
+Deliverable 1.1:
+
+What is the protocol and port number that the server is running on and can we change it to something different?
+
+The protocol is `TCP` and the port number is `31337`. Yes it can be changed to something different by using the `listners` commands to change it. But more on that later.
+ 
+![image](https://github.com/user-attachments/assets/048f747f-a86c-4b44-bd91-72681e351c83)
+
+Creating a new operator on the "sliver-server" tab so I can use "sliver-client" on another window:
+
+Command used:
+
+![image](https://github.com/user-attachments/assets/1e5cefb1-a182-43b3-a112-af78b05c512b)
+
+To run "sliver-client" the following should be entered:
+
+![image](https://github.com/user-attachments/assets/68b98f82-5182-42e8-b7d8-a279ac5e413f)
+
+Then entering `sliver-client` on the command line should connect you:
+
+![image](https://github.com/user-attachments/assets/1c16997d-e13d-4953-a811-3e85b887b1db)
+
+Although nothing else should be running it is important to check that there are no more sessions running 
+
+![image](https://github.com/user-attachments/assets/79c3170a-3ca1-4b3d-854a-b9837fdd3f35)
+
 
