@@ -67,3 +67,8 @@ Failed Telnet from R2 after implementation:
 Successful Telnet from R3 after implementation:
 
 ![image](https://github.com/user-attachments/assets/5ca8ef1c-9b04-4851-bc5d-e6df5a74c125)
+
+***
+# Reflection:
+
+Overall this lab wasn't too hard to grasp. It was mostly a lot of small troubleshooting issues due to me either misreading/misunderstanding the commands in the documentation I was referencing but it didn't take very long to get done and I don't have much to note other than that.
