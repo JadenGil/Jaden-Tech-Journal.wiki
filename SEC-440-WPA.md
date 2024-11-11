@@ -1,8 +1,14 @@
 Deliverable 1:
 
+![image](https://github.com/user-attachments/assets/0f3376d8-fe45-426a-b5b7-15d67d92b394)
 
+![image](https://github.com/user-attachments/assets/9ce92884-76cf-4c7e-a79e-8775aa3e231d)
+
+These images show notepad.exe running and me saving ETWLab.txt to the ETW Folder on the File I/O section of Windows Performance Analyzer.
 
 Deliverable 2:
+
+![image](https://github.com/user-attachments/assets/c4beb4ec-6d0f-4276-8b5e-7a3c74bd5801)
 
 
 
