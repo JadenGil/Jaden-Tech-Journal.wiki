@@ -8,21 +8,23 @@ These images show notepad.exe running and me saving ETWLab.txt to the ETW Folder
 
 Deliverable 2:
 
-![image](https://github.com/user-attachments/assets/c4beb4ec-6d0f-4276-8b5e-7a3c74bd5801)
+Using the search function I found notepad.exe
 
-
+![image](https://github.com/user-attachments/assets/e757e1f2-2890-487e-9971-cb93c459945b)
 
 Deliverable 3:
 
-![image](https://github.com/user-attachments/assets/277d13d9-f4ad-4cce-94ca-b9aec3af2a2a)
+Using logman query by using the name of the provider. (Command highlighted)
+
+![image](https://github.com/user-attachments/assets/80636312-0b64-49e9-ba2c-3f710c815df9)
 
 Deliverable 4:
 
-![image](https://github.com/user-attachments/assets/d7d00b02-5123-4bc9-a3ce-034328d3ecb0)
+![image](https://github.com/user-attachments/assets/37a16bb8-9208-4198-ac1c-f7fb557158bc)
 
 Deliverable 5:
 
-![image](https://github.com/user-attachments/assets/4014d077-b1cb-42f1-8207-03ff18b89801)
+![image](https://github.com/user-attachments/assets/ce2000b8-7f07-4a73-84da-c3c2eb947d93)
 
 Deliverable 6:
 
