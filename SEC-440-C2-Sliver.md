@@ -62,6 +62,8 @@ Although nothing else should be running it is important to check that there are 
 ***
 # Task 2 Creating and using implants:
 
+![image](https://github.com/user-attachments/assets/ef722e29-424d-442c-9475-7483b50bfe92)
+
 First off we need to create a profile. We can do so by entering `profiles new --mtls 192.168.1.10 --format exe --os windows --arch amd64 windows-session` into the command line
 
 Breakdown of the options (from the google doc):
