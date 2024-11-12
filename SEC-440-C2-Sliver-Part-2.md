@@ -17,5 +17,13 @@ Deliverable 1:
 ***
 # Lateral Movement:
 
+To start off this section we have to make two files `users.txt` and `passwords.txt` where we are saving the usernames and passwords for the users on the domain.
+
+![image](https://github.com/user-attachments/assets/ffce854e-61cd-4519-b624-1983772c6c7d)
+
+Now we will want to install crowbar. Just typing in `crowbar` to the terminal will install it if not already installed:
+
+![image](https://github.com/user-attachments/assets/f6acad7a-5045-4ac2-8c40-5df64cd860de)
+
 
 
