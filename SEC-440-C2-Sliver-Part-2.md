@@ -25,5 +25,18 @@ Now we will want to install crowbar. Just typing in `crowbar` to the terminal wi
 
 ![image](https://github.com/user-attachments/assets/f6acad7a-5045-4ac2-8c40-5df64cd860de)
 
+On the Windows machine, remote desktop must be enabled. This is simple to do just type "Remote desktop settings" into the search bar and you'll see a button to enable it.
 
+Now on the Kali machine run the following command with the files that were made before
+
+Deliverable 2:
+
+![image](https://github.com/user-attachments/assets/193cdbe1-46c1-4905-9958-dabdc5a79a1c)
+
+
+Using hydra you can achieve a similar result.
+
+Deliverable 3:
+
+![image](https://github.com/user-attachments/assets/125b7cfa-1bbe-464f-8420-c77af95fd4f3)
 
