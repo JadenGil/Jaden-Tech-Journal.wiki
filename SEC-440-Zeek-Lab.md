@@ -142,3 +142,76 @@ To access Zeek control we can use the command `sudo /opt/zeek/bin/zeekctl` and w
 
 ![image](https://github.com/user-attachments/assets/469f7e7e-f642-4ebc-8d7f-7071cdc55a00)
 
+Deliverable #3.1:
+
+![image](https://github.com/user-attachments/assets/f79c9551-2813-48ce-a534-e44c3b18de58)
+
+to get zeek to start properly you need to make sure that the interface in node.cfg is correct (in my case it was ens160) and then in zeekctl enter `deploy` and it will start properly.
+
+Deliverable #3.2 – Answer based on that the following:
+
+Print the disk usage stats
+
+The `df` command allows you to check this
+
+![image](https://github.com/user-attachments/assets/e0e61f26-344d-43a5-a43b-76269ce92d34)
+
+What scripts are currently loaded
+
+The `scripts` command allows you to see what scripts are currently loaded:
+
+![image](https://github.com/user-attachments/assets/28c0923e-51c2-4e47-8767-279b5878135e)
+
+What does the deploy command do
+
+The `deploy` command starts Zeek after configuration changes or initializes Zeek processes based on the current configuration.
+
+Where is the zeekbase and zeekscriptdir for Zeek
+
+zeekbase: `/opt/zeek/share/zeek/base`
+
+What is the running version of Zeek
+
+6.0.8
+
+![image](https://github.com/user-attachments/assets/37ddc991-dd77-432e-9098-8f0389683d95)
+
+Where are the logs of Zeek stored
+
+`/opt/zeek/logs`
+
+***
+# Using Zeek Scripts
+
+After unzipping the files I can the following commands in the pcap1 and pcap2 directories I made:
+
+In pcap1:
+
+sudo /opt/zeek/bin/zeek –Cr 2018-05-24-Trickbot-infection-in-AD-environment.pcap extract-all-files.zeek
+
+In pcap2:
+
+sudo /opt/zeek/bin/zeek –Cr 2018-05-24-Trickbot-infection-on-single-host.pcap
+
+
+Deliverable #4.1 – After running the previous command, what changed in the directory where the results are stored?
+
+After running those commands the files that were stored in each respective pcap file were extracted and stored in the pcap1 or pcap2 directories. You can see the results in the screenshot below:
+
+![dle](https://github.com/user-attachments/assets/abc455cb-fccb-4769-9aef-ddb99f0bb036)
+
+Deliverable #4.2 – How can we check what file types are extracted?
+
+By using the zeek-cut command we can cat files.log and check what file types are extracted by specifying the `mime_type`
+
+![image](https://github.com/user-attachments/assets/967de186-00c7-41f5-949e-f77e5ab41370)
+
+Deliverable #4.3 – How can we identify each file and from where it was downloaded? 
+
+We can once again use the zeek-cut command but this time we'll specify the id.orig_h and id.resp_h:
+
+![image](https://github.com/user-attachments/assets/fb2ff8ef-e74f-4731-bc82-92a75ed7bbf4)
+
+***
+# Sliver C2 Traffic Analysis
+
