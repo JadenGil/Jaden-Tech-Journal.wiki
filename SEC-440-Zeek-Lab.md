@@ -215,3 +215,40 @@ We can once again use the zeek-cut command but this time we'll specify the id.or
 ***
 # Sliver C2 Traffic Analysis
 
+Deliverable 1 RDP Brute Force Packets:
+
+To start this I made a new Directory for this pcap and the log files called `RDPTest` and ran the command `sudo /opt/zeek/bin/zeek -i ens160 -C -w test.pcap` in order to enter promiscuous mode and read all the network traffic on the network. Once that command is running I went over to the Kali box and ran the same commands as I did in the last lab
+
+Commands used:
+```
+crowbar -b rdp -s <ip-address> -U users.txt -C passwords.txt
+hydra -L users.txt -P passwords.txt <ip-address> rdp
+```  
+
+Crowbar:
+
+![image](https://github.com/user-attachments/assets/2b682fcb-e2da-4ba2-bdd4-762155dc5a44)
+
+Hydra:
+
+![image](https://github.com/user-attachments/assets/0bd3d363-1806-4551-8526-a6a6f3905dc3)
+
+Now back on the XUbuntu we can ctrl+c the process and see that the log files and pcap have been made:
+
+![image](https://github.com/user-attachments/assets/2d110a93-ed02-4cac-9340-2de2acf8bf67)
+
+In the image you can see that there is a new log file that hasn't been there previously called "rdp.log" and we can use this file to analyze the traffic to see that chamuser had been successfully breached both times. I used the following zeek-cut command to narrow down the results to what was majorly important `cat rdp.log | zeek-cut ts cookie uid id.orig_h id.orig_p id.resp_h id.resp_p security_protocol client_name` and got the following results:
+
+![image](https://github.com/user-attachments/assets/2c4f9c71-1eb9-4c24-a3ca-031ae78bba5b)
+
+Xfreerdp cat:
+
+
+`cookie` allows you to see the name of the user that had been rdp'd into and id.orig_h and id.resp_h allow you to see the IP addresses that were communicating with eachother.
+
+
+
+***
+
+Deliverable 2 PsExec task:
+
