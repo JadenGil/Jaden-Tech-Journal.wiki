@@ -81,3 +81,10 @@ The output should look like this:
 
 ![image](https://github.com/user-attachments/assets/127cba58-06f7-4dde-9294-db4c31914162)
 
+going to 127.0.0.1 will take you to this page:
+
+![image](https://github.com/user-attachments/assets/2924ef7a-fef7-4bfe-acb1-9facabaf6335)
+
+Deliverable Test Connection:
+
+![image](https://github.com/user-attachments/assets/5531d755-206e-4edf-84a5-0f25113dadb4)
