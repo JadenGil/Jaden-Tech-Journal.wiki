@@ -1,6 +1,6 @@
 To begin I logged into mysql and made 2 new users with full privileges (for now)
 
-![image](https://github.com/user-attachments/assets/9e826787-72c2-4334-821b-65dbd8cbe860)
+![image](https://github.com/user-attachments/assets/63d8de2c-a7c7-4c33-a68e-d713d2d183ae)
 
 Updated the UFW Firewall rules:
 
