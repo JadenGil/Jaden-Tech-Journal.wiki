@@ -215,7 +215,7 @@ We can once again use the zeek-cut command but this time we'll specify the id.or
 ***
 # Sliver C2 Traffic Analysis
 
-Deliverable 1 RDP Brute Force Packets:
+Deliverable 5.1 RDP Brute Force Packets:
 
 To start this I made a new Directory for this pcap and the log files called `RDPTest` and ran the command `sudo /opt/zeek/bin/zeek -i ens160 -C -w test.pcap` in order to enter promiscuous mode and read all the network traffic on the network. Once that command is running I went over to the Kali box and ran the same commands as I did in the last lab
 
@@ -233,6 +233,11 @@ Hydra:
 
 ![image](https://github.com/user-attachments/assets/0bd3d363-1806-4551-8526-a6a6f3905dc3)
 
+XfreeRDP:
+
+![who](https://github.com/user-attachments/assets/16f3f8d1-ecbf-435c-b2b2-d8b66faf24ef)
+
+
 Now back on the XUbuntu we can ctrl+c the process and see that the log files and pcap have been made:
 
 ![image](https://github.com/user-attachments/assets/2d110a93-ed02-4cac-9340-2de2acf8bf67)
@@ -243,12 +248,75 @@ In the image you can see that there is a new log file that hasn't been there pre
 
 Xfreerdp cat:
 
+![image](https://github.com/user-attachments/assets/e0bff177-06eb-44b9-b803-d25b2ecfd87b)
 
-`cookie` allows you to see the name of the user that had been rdp'd into and id.orig_h and id.resp_h allow you to see the IP addresses that were communicating with eachother.
-
-
+`cookie` allows you to see the name of the user that had been rdp'd into and id.orig_h and id.resp_h allow you to see the IP addresses that were communicating with each other.
 
 ***
 
-Deliverable 2 PsExec task:
+Deliverable 5.2 PsExec task:
+
+Couldn't get to work
+
+***
+
+Deliverable 5.3 Mimikatz:
+
+After making the new directory for the Mimikatz test I started the zeek sessions using  `RDPTest` and ran the command `sudo /opt/zeek/bin/zeek -i ens160 -C -w mimi.pcap`
+
+Then back on the kali box I started sliver and used `mtls` to start the session between the windows box and Kali and entered the shell:
+
+![image](https://github.com/user-attachments/assets/4450b0e9-4e26-4188-8aa4-fd08e00ff02c)
+
+And like the last lab I entered the commands seen in this screenshot into the shell after changing into the `C:\Users\champuser\Downloads` directory.
+
+![image](https://github.com/user-attachments/assets/a45452c4-6b68-487f-99cf-51b2b33e75e8)
+
+Now on the Ubuntu machine we can stop the session and if we LS the directory we can see a new file called ntp.log and weird.log where we will get the info we need from this traffic:
+
+![image](https://github.com/user-attachments/assets/38e72fd6-c769-4a46-83d5-23098c8c3b1c)
+
+
+Using the zeek-cut command seen in the screenshot we can see that the Windows box (192.168.1.10) communicated with 89.116.246.10 in order to get the mimikatz password file
+
+![image](https://github.com/user-attachments/assets/6c0c02f8-be23-43a1-82a6-e7431f3f87e9)
+
+Weird.log shows any out-of-place network traffic that occurred on the network and because Mimikatz uses an address that is not commonplace on our network it shows what happened in this exchange in weird.log:
+
+![image](https://github.com/user-attachments/assets/7ba0ec9e-6452-44c4-99bb-1587f3dc2810)
+
+*** 
+
+Deliverable 5.4 Exfiltration:
+
+Once again I made a new directory for this test called exfil this time and I started the zeek session with `RDPTest` and ran the command `sudo /opt/zeek/bin/zeek -i ens160 -C -w exfil.pcap` 
+
+With that started I switched over to the Kali box and started a PHP listener and ran the command `systeminfo | findstr /B /C:"OS Name" /C:"OS Version" >> C:\Users\Public\Documents\Sysinfo.txt`
+
+![image](https://github.com/user-attachments/assets/9a4a0d54-b1dd-4e06-bd6f-2cfaed04209d)
+
+On the windows box you will see the file that was created:
+
+![image](https://github.com/user-attachments/assets/69eb1bd1-c650-4b6a-a27f-ee945da5b277)
+
+Now we can end the zeek session and check the directory 
+
+![image](https://github.com/user-attachments/assets/be53ac84-717b-498c-bee5-3abdf62886b1)
+
+We can see that once again weird.log is back because of the strange network traffic that just occurred 
+
+![image](https://github.com/user-attachments/assets/e2136777-7e82-4b14-b198-4681e133e594)
+
+The log shows us that 192.168.1.10 (Windows box) and 192.168.1.13 (Kali box) communicated and that there was a single line command that was run and caused something to happen on the windows box (in this case it was making Sysinfo.txt)
+
+***
+# Zui
+
+Installing Zui:
+
+I installed the Debian Linux version of Zui from this website https://www.brimdata.io/download/ onto my machine once that was installed I opened the terminal and entered ` sudo dpkg -i zui_1.18.0_amd64.deb` and it'll install it properly onto the computer:
+
+![image](https://github.com/user-attachments/assets/4d4d8ac5-8c85-489a-a7aa-6adba17d5179)
+
+
 
