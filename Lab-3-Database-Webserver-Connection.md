@@ -67,3 +67,17 @@ Button.js should be in the static/js/ directory and it should look something lik
 
 ![image](https://github.com/user-attachments/assets/f8d070aa-791c-4e4d-b94b-5dfbdee17d1f)
 
+***
+# Running the server
+
+To run the server we need to enter the following:
+
+```
+export FLASK_APP=app.py
+flask run --host=0.0.0.0
+```
+
+The output should look like this:
+
+![image](https://github.com/user-attachments/assets/127cba58-06f7-4dde-9294-db4c31914162)
+
