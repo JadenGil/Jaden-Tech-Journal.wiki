@@ -41,4 +41,29 @@ pip install flask-mysql
 pip install cryptography
 ```
 
+now before moving on we need to make a directory called "static", "js" that is in the static dir, and "templates" which is in the flask dir. It should look something like this at first:
+
+![image](https://github.com/user-attachments/assets/af163495-b6b0-4dde-a1fb-86afcfc004ec)
+
+
+***
+# Creating app.py
+
+I made app.py using `sudo nano app.py` and it should look something like this:
+
+![image](https://github.com/user-attachments/assets/29bc71fd-a1b4-4d76-a820-a6b4e068bcf9)
+
+***
+# Creating button.html
+
+Button.html will be in the templates directory and should look something like this:
+
+![image](https://github.com/user-attachments/assets/097c28fb-34a9-4593-909f-1e3e98b0ebea)
+
+***
+# Creating button.js
+
+Button.js should be in the static/js/ directory and it should look something like this:
+
+![image](https://github.com/user-attachments/assets/f8d070aa-791c-4e4d-b94b-5dfbdee17d1f)
 
