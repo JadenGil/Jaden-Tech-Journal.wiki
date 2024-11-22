@@ -262,17 +262,17 @@ Couldn't get to work
 
 Deliverable 5.3 Mimikatz:
 
-After making the new directory for the Mimikatz test I started the zeek sessions using  `RDPTest` and ran the command `sudo /opt/zeek/bin/zeek -i ens160 -C -w mimi.pcap`
+After making the new directory for the Mimikatz test I started the Zeek sessions using  `RDPTest` and ran the command `sudo /opt/zeek/bin/zeek -i ens160 -C -w mimi.pcap`
 
-Then back on the kali box I started sliver and used `mtls` to start the session between the windows box and Kali and entered the shell:
+Then back on the Kali box I started Sliver and used `mtls` to start the session between the Windows box and Kali and entered the shell:
 
 ![image](https://github.com/user-attachments/assets/4450b0e9-4e26-4188-8aa4-fd08e00ff02c)
 
-And like the last lab I entered the commands seen in this screenshot into the shell after changing into the `C:\Users\champuser\Downloads` directory.
+And like the last lab, I entered the commands seen in this screenshot into the shell after changing into the `C:\Users\champuser\Downloads` directory.
 
 ![image](https://github.com/user-attachments/assets/a45452c4-6b68-487f-99cf-51b2b33e75e8)
 
-Now on the Ubuntu machine we can stop the session and if we LS the directory we can see a new file called ntp.log and weird.log where we will get the info we need from this traffic:
+Now on the Ubuntu machine, we can stop the session and if we LS the directory we can see a new file called ntp.log and weird.log where we will get the info we need from this traffic:
 
 ![image](https://github.com/user-attachments/assets/38e72fd6-c769-4a46-83d5-23098c8c3b1c)
 
@@ -289,17 +289,17 @@ Weird.log shows any out-of-place network traffic that occurred on the network an
 
 Deliverable 5.4 Exfiltration:
 
-Once again I made a new directory for this test called exfil this time and I started the zeek session with `RDPTest` and ran the command `sudo /opt/zeek/bin/zeek -i ens160 -C -w exfil.pcap` 
+Once again I made a new directory for this test called exfil this time and I started the Zeek session with `RDPTest` and ran the command `sudo /opt/zeek/bin/zeek -i ens160 -C -w exfil.pcap` 
 
 With that started I switched over to the Kali box and started a PHP listener and ran the command `systeminfo | findstr /B /C:"OS Name" /C:"OS Version" >> C:\Users\Public\Documents\Sysinfo.txt`
 
 ![image](https://github.com/user-attachments/assets/9a4a0d54-b1dd-4e06-bd6f-2cfaed04209d)
 
-On the windows box you will see the file that was created:
+On the Windows box you will see the file that was created:
 
 ![image](https://github.com/user-attachments/assets/69eb1bd1-c650-4b6a-a27f-ee945da5b277)
 
-Now we can end the zeek session and check the directory 
+Now we can end the Zeek session and check the directory 
 
 ![image](https://github.com/user-attachments/assets/be53ac84-717b-498c-bee5-3abdf62886b1)
 
@@ -307,7 +307,7 @@ We can see that once again weird.log is back because of the strange network traf
 
 ![image](https://github.com/user-attachments/assets/e2136777-7e82-4b14-b198-4681e133e594)
 
-The log shows us that 192.168.1.10 (Windows box) and 192.168.1.13 (Kali box) communicated and that there was a single line command that was run and caused something to happen on the windows box (in this case it was making Sysinfo.txt)
+The log shows us that 192.168.1.10 (Windows box) and 192.168.1.13 (Kali box) communicated and that there was a single line command that was run and caused something to happen on the Windows box (in this case it was making Sysinfo.txt)
 
 ***
 # Zui
@@ -327,7 +327,7 @@ There are 4 executables that you can see in the Trickbot-infection-in-AD pcap fi
 
 Deliverable 6.2:
 
-This null session was attempted to a domain and not an IP like the rest of them. I used the filter `_path=="smb_mapping"` which can be achieved by wither right-clicking on the smb_mapping sections or you can lookup how to filter the results manually:
+This null session was attempted to a domain and not an IP like the rest of them. I used the filter `_path=="smb_mapping"` which can be achieved by either right-clicking on the smb_mapping sections or you can look up how to filter the results manually:
 
 ![image](https://github.com/user-attachments/assets/4a24913c-4ef1-4041-9ef2-790016aadbd9)
 
@@ -337,3 +337,10 @@ This recording shows the filter command `_path=="http" | "WinHTTP loader/1.0"` w
 
 
 https://github.com/user-attachments/assets/370f3a6f-be81-4d7d-b023-478c45012888
+
+***
+# Reflection
+
+This lab was a lot. There was a lot of new software that I had never used before like Zeek and Zui but overall I enjoyed the learning experience. While confusing at some points I was very impressed by the versatility of Zeek. There was a point about halfway through this lab where I was having trouble figuring out what interface I should use to complete the Sliver deliverables but I found out that even tho the Kali box is on eth0 and the Xubuntu machine is on ens160 through the use of Zeeks "promiscuous" mode I could just set the interface to ens160 and it would still gather all of the traffic on devices running the same IP address.
+
+Zui was probably the part I struggled with the most. Using Zeek to examine the pcap files in the command line was surprisingly easy but adding the GUI on top of that gave me whiplash since I had to figure out an entirely new way of sorting out the results. But once I figured out how filtering in Zui worked it wasn't so bad. I think my major complaint with that section is that was surprisingly hard to find decent documentation on how filtering works in Zui but with the help of some other classmates and further googling I was able to make it through just fine.
