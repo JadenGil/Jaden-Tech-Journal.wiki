@@ -319,4 +319,21 @@ I installed the Debian Linux version of Zui from this website https://www.brimda
 ![image](https://github.com/user-attachments/assets/4d4d8ac5-8c85-489a-a7aa-6adba17d5179)
 
 
+Deliverable 6.1:
 
+There are 4 executables that you can see in the Trickbot-infection-in-AD pcap file and they're highlighted in the screenshot:
+
+![image](https://github.com/user-attachments/assets/d6600543-6795-4157-8b7c-05edb7c0c629)
+
+Deliverable 6.2:
+
+This null session was attempted to a domain and not an IP like the rest of them. I used the filter `_path=="smb_mapping"` which can be achieved by wither right-clicking on the smb_mapping sections or you can lookup how to filter the results manually:
+
+![image](https://github.com/user-attachments/assets/4a24913c-4ef1-4041-9ef2-790016aadbd9)
+
+Deliverable 6.3:
+
+This recording shows the filter command `_path=="http" | "WinHTTP loader/1.0"` which takes the path http and filters out all of the options that don't include "WinHTTP loader/1.0"
+
+
+https://github.com/user-attachments/assets/370f3a6f-be81-4d7d-b023-478c45012888
