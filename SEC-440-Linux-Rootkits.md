@@ -77,3 +77,22 @@ Deliverable 2:
 ***
 # Time for Zeek
 
+Deliverable 3:
+
+![image](https://github.com/user-attachments/assets/1f21e1e9-e6b2-468f-98ee-a4b2a5c9ac19)
+
+![image](https://github.com/user-attachments/assets/d90b272c-e0a9-4346-afdc-38731e91e1d5)
+
+The first screenshot suggests the activity might involve command injection or malicious use of HTTP to compromise a server because of the following we can tell:
+
+Source (id.orig_h & id.orig_p): 192.168.1.10:43250 is the client that initiated the request.
+
+Destination (id.resp_h & id.resp_p): 192.168.1.20:80 is the server that responded.
+
+HTTP Method (method): GET is used to request a resource.
+
+URI: /authg?c=/bin/sh|ncat indicates a potential exploit attempt to execute a shell command using ncat.
+
+Status Code (status_code): 200 confirms the server responded successfully
+
+In the second screenshot, the rejected and reset TCP connections suggest scanning or probing behavior, potentially a reconnaissance phase
