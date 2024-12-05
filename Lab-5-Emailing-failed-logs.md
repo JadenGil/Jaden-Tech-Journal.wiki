@@ -25,3 +25,15 @@ Made a file called dbsec.bash:
 
 ![image](https://github.com/user-attachments/assets/5309d2ea-dad4-4dc2-9168-6c2cf61c55eb)
 
+Output:
+
+![image](https://github.com/user-attachments/assets/5ce9e82f-f5bd-4d49-8545-1f0b6dd19c82)
+
+Deliverable 2:
+
+crontab -l output after editing:
+
+![image](https://github.com/user-attachments/assets/15addcea-d216-4dd5-bd99-5ebc873b1797)
+
+Deliverable 3:
+
