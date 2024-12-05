@@ -38,3 +38,10 @@ Now in dbsec.bash:
 ***
 My own script:
 
+![image](https://github.com/user-attachments/assets/767ebcd5-7c86-4fca-9441-93f113400122)
+
+Deliverable 3:
+
+![image](https://github.com/user-attachments/assets/b6e75602-7c41-4cba-9ac5-fc2d4d3e410b)
+
+I'm not sure why the outputs are so messy since I'm using the exact code with slight modifications to make it so it'll get connect instead of access denied messages but both outputs were messy so I just moved on since all the necessary info is there.
