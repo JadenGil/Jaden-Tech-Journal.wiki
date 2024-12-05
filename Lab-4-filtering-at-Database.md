@@ -37,3 +37,25 @@ Deliverable 1:
 ***
 # Checks:
 
+I used the following article to learn about MySQL checks and constraints:
+
+https://www.w3schools.com/mysql/mysql_check.asp
+
+Commands used:
+
+```
+ALTER TABLE cats
+ADD CONSTRAINT chk_birthday CHECK (birthday <= '2024-11-23');
+```
+Deliverable 2:
+
+![image](https://github.com/user-attachments/assets/160f1aba-3636-4616-a8af-4b0e5aeaa9cf)
+
+Deliverable 3:
+
+```
+ALTER TABLE cats
+ADD CONSTRAINT chk_name_length CHECK (CHAR_LENGTH(name) <= 12);
+```
+
+![extra](https://github.com/user-attachments/assets/afc784e5-b466-419d-9936-aec1f71e2c6d)
