@@ -78,7 +78,9 @@ Now on the snapshot page, we will want to add a tag with the following settings 
 
 ![image](https://github.com/user-attachments/assets/7e71b5bf-7e44-4779-af49-771f9fbb848a)
 
-You will now see the snapshot that was just made:
+You will now see the snapshot that was just made
+
+Deliverable 5:
 
 ![image](https://github.com/user-attachments/assets/ac655a8f-503c-42ce-9bad-48db583edee0)
 
@@ -94,4 +96,20 @@ To restore things on our machine we will want to go back to our snapshots and do
 ![image](https://github.com/user-attachments/assets/3e2cdd5b-5ada-4dfc-9f5a-b810df9cb66f)
 
 Then we want to make a tag with the settings you see in the screenshot:
+
+![image](https://github.com/user-attachments/assets/692e117e-739b-4f0e-a84f-3df5a3bfbf4a)
+
+Then we want to go to the volumes tab again and attach the volume:
+
+![image](https://github.com/user-attachments/assets/3534a0ee-a193-44f3-b852-845f39c475c7)
+
+In the attached volume page we want the following settings:
+
+![image](https://github.com/user-attachments/assets/4aff815f-4e29-4da8-a625-5d41f6acef29)
+
+Now we can restore the file with the following commands
+
+Deliverable 6:
+
+![image](https://github.com/user-attachments/assets/28c420cb-ec39-4386-97fb-d64eeadd1ee5)
 
