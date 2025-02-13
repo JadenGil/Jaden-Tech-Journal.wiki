@@ -1,4 +1,4 @@
-### Creating a volume and connecting to Lab
+### Creating a volume and connecting to the Lab:
 
 To start this lab we will be going to the EC2 section of AWS like usual but this time there is a pre-made lab machine in the instances tab so we need to start by creating a new EBS Volume.
 
@@ -63,7 +63,35 @@ Now when we run `df -h` we will see our volume on the list:
 
 ![image](https://github.com/user-attachments/assets/532fb207-2577-4025-93e2-a4ab6d186b91)
 
+Now we can add files to the new directory:
 
+![image](https://github.com/user-attachments/assets/c1481fd8-f17d-4ad6-bc18-c32f956bb912)
 
+***
+### Creating EBS Snapshot:
 
+Back in the EC2 menu we want to create a snapshot by following the steps in this snapshot:
+
+![image](https://github.com/user-attachments/assets/b1ab050b-3664-468a-82df-85514aaaa89a)
+
+Now on the snapshot page, we will want to add a tag with the following settings and create the snapshot:
+
+![image](https://github.com/user-attachments/assets/7e71b5bf-7e44-4779-af49-771f9fbb848a)
+
+You will now see the snapshot that was just made:
+
+![image](https://github.com/user-attachments/assets/ac655a8f-503c-42ce-9bad-48db583edee0)
+
+Now we will want to go ahead and delete the file we made previously:
+
+![image](https://github.com/user-attachments/assets/c9912adf-c320-45e1-aaf2-d5612b646d08)
+
+***
+### Restoring with the Snapshot:
+
+To restore things on our machine we will want to go back to our snapshots and do the following:
+
+![image](https://github.com/user-attachments/assets/3e2cdd5b-5ada-4dfc-9f5a-b810df9cb66f)
+
+Then we want to make a tag with the settings you see in the screenshot:
 
