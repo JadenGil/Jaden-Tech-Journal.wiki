@@ -33,4 +33,40 @@ Make sure to name the key with an alias!
 
 ![image](https://github.com/user-attachments/assets/1cf79186-6506-4f2c-bcde-05bc6d7f77e5)
 
+Deliverable 2:
 
+![image](https://github.com/user-attachments/assets/3b3413b5-ec1d-4ee1-99f6-6041e3d4dbae)
+
+***
+### Using native S3 SSE to protect a file in S3 Bucket:
+
+Now we want to go back to the S3 page and then we want to click "upload" on our bucket from here we will upload a new file and then we want to expand the "properties" tab:
+
+![image](https://github.com/user-attachments/assets/9985c9b6-88b6-4a8d-95ac-338f671e7176)
+
+We want to keep the storage class set as "Standard" but it is important to note the features of the other storage classes:
+
+![image](https://github.com/user-attachments/assets/64e9f10b-e069-4c49-992a-050362786355)
+
+Then we want to scroll down to the Server-side encryption section and select the following settings:
+
+![image](https://github.com/user-attachments/assets/10ce0b6f-dee0-43c3-bd70-2084cb7f3c3a)
+
+Then we can scroll down and select "upload"
+
+Deliverable 3:
+
+![image](https://github.com/user-attachments/assets/a9e3e591-ff73-475c-a496-165aa1da6789)
+
+***
+### Use native AWS KMS SSE to protect a file in S3 Bucket:
+
+To do this we will follow almost the exact same steps we did in the instructions above but this time when making the server-side encryption we will use the following highlighted settings:
+
+![image](https://github.com/user-attachments/assets/50e4978a-1ae6-4f68-95a9-7a773a5620cb)
+
+When choosing the key make sure it's the one that was most recently made!
+
+Deliverable 4:
+
+![image](https://github.com/user-attachments/assets/06c273c5-d27c-4f8b-8f6c-05497a69a8d8)
