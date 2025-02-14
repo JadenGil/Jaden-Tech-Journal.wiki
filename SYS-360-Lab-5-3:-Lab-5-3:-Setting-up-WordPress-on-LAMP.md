@@ -93,3 +93,4 @@ Deliverable 1:
 
 ![image](https://github.com/user-attachments/assets/6f6b8b52-1953-4d01-b689-dd92392ad632)
 
+http://18.234.204.207/wp-admin/
