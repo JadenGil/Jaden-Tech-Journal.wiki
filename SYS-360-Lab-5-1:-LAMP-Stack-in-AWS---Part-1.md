@@ -62,3 +62,19 @@ Deliverable 1:
 ***
 ### Testing the LAMP Server:
 
+In CMD run the command `echo "<?php phpinfo(); ?>" > /var/www/html/phpinfo.php`
+
+![image](https://github.com/user-attachments/assets/45f5664e-3b06-4538-a651-65eb647b7b8f)
+
+Now if we add `/phpinfo.php` to our URL we will be shown the PHP information page
+
+Deliverable 2:
+
+![image](https://github.com/user-attachments/assets/c1e9bb0e-f52e-43b5-bb4d-899985bf012f)
+
+Now we can delete the phpinfo file from the directory:
+
+![image](https://github.com/user-attachments/assets/b0ef9d1f-dc07-453f-b50e-9f6ed07aa950)
+
+![image](https://github.com/user-attachments/assets/b6da5436-dd58-4569-9a0f-b5725690142f)
+
