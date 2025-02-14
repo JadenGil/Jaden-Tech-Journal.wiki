@@ -86,3 +86,10 @@ Same with httpd:
 
 ![image](https://github.com/user-attachments/assets/19856f41-73c5-47e9-8d2c-996965894aa9)
 
+***
+### Deliverables:
+
+Deliverable 1:
+
+![image](https://github.com/user-attachments/assets/6f6b8b52-1953-4d01-b689-dd92392ad632)
+
