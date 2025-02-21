@@ -172,7 +172,59 @@ The attach volume settings should look like the following:
 
 Then select "attach volume"
 
-Deliverable 5:
+Deliverable 6:
 
 https://github.com/user-attachments/assets/3df24a16-6dcc-4c84-bf29-fff59fc282c3
 
+***
+### Disabling the encryption key and observing the effects:
+
+We now want to go back to KMS and navigate to Customer managed keys if not already there. 
+
+Then we will select our key go to "Actions" and select "Disable":
+
+(It will make you confirm that you want to disable the key)
+
+![image](https://github.com/user-attachments/assets/b9e938de-1719-4389-88fe-5a1196df7a06)
+
+With the key disabled navigate to EC2 again go to instances and select Labinstance and start the instance again:
+
+![image](https://github.com/user-attachments/assets/921611d9-8159-4b75-a27f-0e1f08e41ee4)
+
+Hit the refresh button located on the page and you will notice the instance is still stopped:
+
+![image](https://github.com/user-attachments/assets/8d6cd2e1-e31e-41b1-8809-5949baa90ac8)
+
+We will now navigate back to S3 go to "buckets" select the image bucket and select the clock png and open it. We will once again get an error but this time it is due to KMS being disabled:
+
+![image](https://github.com/user-attachments/assets/3eaab034-425b-472f-b5f8-ff3a059161d2)
+
+Now we will go back to CloudTrail and examine the event history and select the "DisableKey" event link:
+
+![image](https://github.com/user-attachments/assets/2e3e0452-e2ca-4547-be33-ca7636792a83)
+
+Examining the event details will show us that we disabled the AWS KMS key a few minutes ago.
+
+Then we will go back to event history and select the "StartInstances" link:
+
+![image](https://github.com/user-attachments/assets/11893e3c-3c3a-488a-ab10-145d859da4ab)
+
+This will show us our request to start the instance was successful but the instance never got to the Running state.
+
+Going back to the event history we now want to select the "CreateGrant" link:
+
+![image](https://github.com/user-attachments/assets/63ce5f38-c649-4f95-9d83-dd081784349c)
+
+We will see our Decryption operation as well as the operation error code.
+
+Deliverable 7:
+
+![image](https://github.com/user-attachments/assets/637de938-ee7b-4daf-b753-4b938416a6e5)
+
+Now we can finally return to KMS and re-enable our key:
+
+![image](https://github.com/user-attachments/assets/0374a3e8-4b9f-4657-8024-d86bebf1744e)
+
+Then we can go back into our EC2 instances and start Labinstance with no errors again:
+
+![image](https://github.com/user-attachments/assets/b9f24223-dbd2-4705-b7f5-62f6e5aec5d5)
