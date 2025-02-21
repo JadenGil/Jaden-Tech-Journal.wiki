@@ -134,3 +134,45 @@ Enter the following information and select "Create snapshot":
 
 ![image](https://github.com/user-attachments/assets/4e76c8a9-6663-4896-92af-fcb208ac6467)
 
+Then under "Elastic Block Store" in the navigation pane select "Snapshots":
+
+![image](https://github.com/user-attachments/assets/0b9f0b86-8d7a-443e-beb7-d6031679179d)
+
+We want to wait till the snapshot status says "Completed" and we will also notice that the snapshot is not encrypted.
+
+We now want to select the snapshot select "Actions" and "Create volume from snapshot":
+
+![image](https://github.com/user-attachments/assets/549c28ac-a924-49a8-9263-f32409dc0388)
+
+The volume settings should be the following:
+
+![image](https://github.com/user-attachments/assets/a98f8303-0874-46fa-a5a0-aed158b747a7)
+
+And then we can select "Create volume".
+
+Under elastic block storage select "Volumes" and we will see that there are now 2 volumes:
+
+![image](https://github.com/user-attachments/assets/b762269f-de10-402a-98e1-d9bbdee5fd3b)
+
+Take a look at the volumes and see which one is "in-use" we will want to rename that volume to "Old unencrypted root volume":
+
+![image](https://github.com/user-attachments/assets/aad0078a-1202-411e-a40e-2cb76737f57e)
+
+Then select that volume, select "Actions" and then select "Detach volume":
+
+![image](https://github.com/user-attachments/assets/ad3807e5-c79d-4fa7-a2bf-1f6db896d371)
+
+Change the other volume name to `New encrypted root volume` select it and then go to "actions" and select "attach volume":
+
+![image](https://github.com/user-attachments/assets/5621268e-3e0a-4062-86d0-c1cf0b593ee9)
+
+The attach volume settings should look like the following:
+
+![image](https://github.com/user-attachments/assets/a80f858a-9016-4e83-9728-1ef63a754591)
+
+Then select "attach volume"
+
+Deliverable 5:
+
+https://github.com/user-attachments/assets/3df24a16-6dcc-4c84-bf29-fff59fc282c3
+
