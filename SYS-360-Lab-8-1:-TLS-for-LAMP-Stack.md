@@ -58,7 +58,7 @@ We now want to open the `/etc/httpd/conf.d/ssl.conf` directory to comment out th
 
 ![image](https://github.com/user-attachments/assets/3ea7d138-0fa3-40b3-aeca-d245a4857527)
 
-Make sure the changes are saved and restart apache:
+Make sure the changes are saved and restart Apache:
 
 ![image](https://github.com/user-attachments/assets/61e2de5f-cfbc-4614-a716-0df660e1ca89)
 
@@ -92,3 +92,45 @@ Though the overview shows that there are Trust issues as you used a self-signed 
 
 ✗ Forward secrecy is not fully supported. [Forward secrecyLinks to an external site.](https://en.wikipedia.org/wiki/Forward_secrecy) is a feature of algorithms that encrypt using temporary (ephemeral) session keys derived from the private key. This means in practice that attackers cannot decrypt HTTPS data even if they possess a web server's long-term private key.
 ***
+
+To fix the TLS config we will need to edit the file `/etc/httpd/conf.d/ssl.conf` and comment out the line `SSLProtocol all -SSLv3` and add the directive `SSLProtocol -SSLv2 -SSLv3 -TLSv1 -TLSv1.1 +TLSv1.2` underneath:
+
+![image](https://github.com/user-attachments/assets/c8ad49c4-a088-42f4-883b-980d194717d5)
+
+***
+Notes from lab:
+
+This directive explicitly disables SSL versions 2 and 3, as well as TLS versions 1.0 and 1.1. The server now refuses to accept encrypted connections with clients using anything except TLS 1.2. The verbose wording in the directive conveys more clearly, to a human reader, what the server is configured to do.
+
+Disabling TLS versions 1.0 and 1.1 in this manner blocks a small percentage of outdated web browsers from accessing your site.
+***
+
+Now we want to edit the file `/etc/httpd/conf.d/ssl.conf` and comment out the line `SSLCipherSuite`:
+
+![image](https://github.com/user-attachments/assets/6b3fdf46-f1c4-4fa9-a1aa-d38f7a24d78a)
+
+Using this website https://ssl-config.mozilla.org/#server=apache&version=2.4.62&config=intermediate&openssl=1.1.0&guideline=5.7 we want to enter the following information:
+
+![image](https://github.com/user-attachments/assets/4f4cf732-addf-4c08-98d9-8c11f6cbc11d)
+
+Once we hit the enter key it will provide us with a lot of information but we only want the SSLCipherSuite and we can copy it and put it into the file we just edited:
+
+![image](https://github.com/user-attachments/assets/a151d46a-1acc-4302-bef4-adb5b79d4b59)
+
+There is much more to that cipher but it gets cut off by the screen.
+
+Just below that section in the file, we will want to uncomment the highlighted directive:
+
+![image](https://github.com/user-attachments/assets/118f6451-534b-44c9-bf77-1891ed1643d0)
+
+***
+Note from lab: This directive forces the server to prefer high-ranking ciphers, including (in this case) those that support forward secrecy. With this directive turned on, the server tries to establish a strong secure connection before falling back to allowed ciphers with lesser security.
+***
+
+Now we want to save the changes and restart Apache and go back to https://www.ssllabs.com/ssltest/ and clear the cache before putting the DNS IP back into the website.
+
+Deliverable 2:
+
+![image](https://github.com/user-attachments/assets/84773345-5182-488c-a1de-edeb073f74f5)
+
+ 
