@@ -50,3 +50,32 @@ Choose Cancel at the bottom of the screen.
 ***
 
 Now we want to select monitoring:
+
+![image](https://github.com/user-attachments/assets/a0a39250-de60-4ea3-b424-f536629e7a84)
+
+Browse through the charts to see the kinds of information that are available to you.
+
+***
+### Explore the AWS resources that support your application:
+
+Now we want to go to the search bar and navigate to EC2 and choose instances. You will see the two following instances:
+
+![image](https://github.com/user-attachments/assets/79ba2ab4-c336-49df-9812-979e4a53fa42)
+
+***
+Note from lab:
+
+If you want to continue exploring the Amazon EC2 service resources that were created by Elastic Beanstalk, feel free to explore them. You will find:
+
+A security group with port 80 open
+
+A load balancer that both instances belong to
+
+An Auto Scaling group that runs from two to six instances, depending on the network load
+
+ Though Elastic Beanstalk created these resources for you, you still have access to them.
+***
+
+![image](https://github.com/user-attachments/assets/6836e773-db11-491f-ad64-b260552eb2cb)
+
+
