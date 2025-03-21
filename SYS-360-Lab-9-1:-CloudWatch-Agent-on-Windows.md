@@ -1,4 +1,4 @@
-This lab was done by Jaden Gilmond and Sam Vaudo
+This lab was done by Jaden Gilmond and Sam Vaudo on TeamFore
 
 ### Creating an IAM Role:
 
