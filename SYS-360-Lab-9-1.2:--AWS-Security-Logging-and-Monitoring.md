@@ -143,3 +143,6 @@ Deliverable 1:
 ![image](https://github.com/user-attachments/assets/8d89eb41-428f-4047-bf15-b9bc182cb4e1)
 
 
+Deliverable 2:
+
+![image](https://github.com/user-attachments/assets/582671db-6312-4199-bac4-8be18e914311)
