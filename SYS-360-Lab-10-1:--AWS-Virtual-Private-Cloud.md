@@ -87,3 +87,6 @@ We will now want to SSH into the instance then we will install and start apache2
 
 ![image](https://github.com/user-attachments/assets/bc237f1d-5557-43f1-93aa-cee8f418be8f)
 
+Deliverable 6:
+
+![image](https://github.com/user-attachments/assets/09303cce-c1e8-42d8-a897-5643f7cfd0d0)
