@@ -11,3 +11,4 @@ Then start HTTPD
 ***
 ### Jump Box/Bastion SSH:
 
+We will need a second instance made exactly the same as our first public instance, but this one will not have Apache running on it. We also need to ensure that LampKey.pem is transferred over to that instance and can SSH into our other Public and Private instances.
