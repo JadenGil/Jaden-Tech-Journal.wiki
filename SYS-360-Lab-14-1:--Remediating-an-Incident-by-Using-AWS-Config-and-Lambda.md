@@ -99,3 +99,47 @@ The final settings should look something like this:
 
 If so- save.
 
+Now select the link for "EC2SecurityGroup" and take a look over the information:
+
+![image](https://github.com/user-attachments/assets/741a5b85-06aa-4e07-9e13-7ab5efe3f58a)
+
+***
+### Revisiting the security group configuration
+
+Now we want to go back to VPC and we will be checking the security groups again.
+
+LabSG1's inbound rules should now look like this:
+
+![image](https://github.com/user-attachments/assets/2ad47e47-74cc-492d-b694-50f213111129)
+
+***
+Note from lab: Recall that you defined inbound rules for SMTPS and IMAPS, as well as HTTP and HTTPS, on this security group. However, the rules for SMTPS and IMAPS no longer exist. Also, recall that you set the IP version for all rules to only IPv4, but now the HTTP and HTTPS rules are defined for IPv4 and IPv6.
+
+In summary, you modified the inbound rules in this security group to look like the ones in the following screenshot. However, they have been significantly modified to look like the previous screenshot.
+***
+
+Now we want to navigate to the Lambda console and under functions select awsconfig_lambda_security_group
+
+Info about the code from the lab:
+
+![image](https://github.com/user-attachments/assets/c97ff232-47bb-461d-9768-9d0cc35e781a)
+
+***
+### Using CloudWatch logs for verification
+
+Now we want to navigate to CloudWatch and navigate to the Log groups tab and select awsconfig_lambda_security_group: 
+
+![image](https://github.com/user-attachments/assets/8ac22bec-1b81-4e99-999e-0785b2909db1)
+
+in the log streams section of the page select "search all" and on the next page filter for "revoke all":
+
+![image](https://github.com/user-attachments/assets/427ba9a0-a1ec-42ee-8292-34efcd22d739)
+
+That is the end of the lab.
+
+***
+### Deliverables:
+
+![image](https://github.com/user-attachments/assets/78570ce7-02e9-459e-82e0-0ce998ec71f2)
+
+
